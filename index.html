@@ -439,14 +439,12 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
 <section data-screen-label="07 Tecnología partners" style="border-top:1px solid #F1F4F8;border-bottom:1px solid #F1F4F8;padding:clamp(24px,2.6vw,36px) 0">
   <div data-reveal="1" style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 48px">
     <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55);flex:none">Trabajamos con tecnología de</div>
-    <div style="flex:1 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:12px 28px;align-items:center">
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/dahua.svg" alt="Dahua" loading="lazy" style="height:30px;max-width:min(100%,120px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/ajax.svg" alt="Ajax" loading="lazy" style="height:38px;max-width:min(100%,60px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/starlink.svg" alt="Starlink" loading="lazy" style="height:38px;max-width:min(100%,80px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/ruijie-t.png" alt="Ruijie" loading="lazy" style="height:22px;max-width:min(100%,96px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/ubiquiti-t.png" alt="Ubiquiti" loading="lazy" style="height:34px;max-width:min(100%,116px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/hikvision-t.png" alt="Hikvision" loading="lazy" style="height:17px;max-width:min(100%,140px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
-      <div style="height:52px;display:flex;align-items:center;justify-content:center;min-width:0"><img src="assets/marcas/forza-t.png" alt="Forza" loading="lazy" style="height:26px;max-width:min(100%,120px);width:auto;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s" style-hover="filter:grayscale(0);opacity:1"></div>
+    <div onPointerDown="{{ bDown }}" onPointerMove="{{ bMove }}" onPointerUp="{{ bUp }}" onPointerCancel="{{ bUp }}" onMouseEnter="{{ bEnter }}" onMouseLeave="{{ bLeave }}" style="flex:1 1 520px;min-width:0;overflow:hidden;cursor:grab;touch-action:pan-y;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%)">
+      <div ref="{{ bRef }}" style="display:flex;align-items:center;gap:clamp(40px,4.5vw,64px);width:max-content;padding-right:clamp(40px,4.5vw,64px);will-change:transform">
+        <sc-for list="{{ techLogos }}" as="lg" hint-placeholder-count="8">
+          <div style="flex:none;height:52px;display:flex;align-items:center;justify-content:center"><img src="{{ lg.src }}" alt="{{ lg.alt }}" draggable="false" style="height:{{ lg.h }};width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1);opacity:.6;transition:filter .25s,opacity .25s;user-select:none;-webkit-user-drag:none" style-hover="filter:grayscale(0);opacity:1"></div>
+        </sc-for>
+      </div>
     </div>
   </div>
 </section>
@@ -984,6 +982,10 @@ class Component extends DCLogic {
         { n: '03', title: 'Activamos el protocolo', desc: 'Disuasión en el lugar, aviso a tu equipo y conexión directa con Carabineros.' }
       ].map((s, i) => ({ ...s, delay: i * 120 })),
       row1: r1.concat(r1), row2: r2.concat(r2), brandsLoop: brands.concat(brands),
+      techLogos: (l => l.concat(l))([
+        ['dahua-tech.png', 'Dahua Technology', '28px'], ['hikvision-t.png', 'Hikvision', '17px'], ['ubiquiti-t.png', 'Ubiquiti', '34px'], ['ruijie-reyee.png', 'Ruijie Reyee', '22px'],
+        ['tp-link.png', 'TP-Link', '34px'], ['zkteco.png', 'ZKTeco', '26px'], ['starlink.svg', 'Starlink', '38px'], ['forza-t.png', 'Forza', '26px']
+      ].map(([f, alt, h]) => ({ src: 'assets/marcas/' + f, alt, h }))),
       c1Ref: this.c1Ref, c2Ref: this.c2Ref, bRef: this.bRef,
       c1Down: this.tDown('c1'), c1Move: this.tMove('c1'), c1Up: this.tUp('c1'), c1Enter: () => { this.tk.c1.hover = true; }, c1Leave: () => { this.tk.c1.hover = false; this.tk.c1.drag = false; },
       c2Down: this.tDown('c2'), c2Move: this.tMove('c2'), c2Up: this.tUp('c2'), c2Enter: () => { this.tk.c2.hover = true; }, c2Leave: () => { this.tk.c2.hover = false; this.tk.c2.drag = false; },
