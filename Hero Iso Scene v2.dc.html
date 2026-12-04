@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>@keyframes camPan{0%,100%{object-position:0% 50%}50%{object-position:100% 50%}}@keyframes camCardIn{from{opacity:0;margin-top:6px}to{opacity:1;margin-top:0}}@keyframes droneMove{0%,100%{transform:translate(0px,0px)}25%{transform:translate(97px,56px)}50%{transform:translate(170px,14px)}75%{transform:translate(73px,-42px)}}@keyframes droneBob{0%,100%{transform:translateY(0px)}50%{transform:translateY(-6px)}}@keyframes droneScan{0%,100%{opacity:1}50%{opacity:.45}}@keyframes camSweep1{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(18deg)}}@keyframes camSweep2{0%,100%{transform:rotate(-28deg)}50%{transform:rotate(12deg)}}@keyframes fireBlink{0%,55%,100%{opacity:.15}60%,75%{opacity:1}}@keyframes hsPulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}@keyframes camSweep3{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(24deg)}}</style>
+</helmet>
+<div style="position:relative;width:100%;aspect-ratio:1640/1100">
+    <img src="{{ baseSrc }}" alt="Escena isométrica del centro logístico" decoding="async" fetchpriority="high" style="width:100%;height:100%;display:block">
+    <svg viewBox="-780 -200 1640 1100" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
+      <defs><radialGradient id="f1" gradientUnits="userSpaceOnUse" cx="243.7" cy="382.2" r="260"><stop offset="0" stop-color="#62D6F5" stop-opacity=".5"></stop><stop offset=".55" stop-color="#62D6F5" stop-opacity=".16"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity="0"></stop></radialGradient><radialGradient id="s1" gradientUnits="userSpaceOnUse" cx="243.7" cy="382.2" r="260"><stop offset="0" stop-color="#62D6F5" stop-opacity=".9"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity="0"></stop></radialGradient><radialGradient id="f2" gradientUnits="userSpaceOnUse" cx="-514.1" cy="175.7" r="430"><stop offset="0" stop-color="#62D6F5" stop-opacity=".5"></stop><stop offset=".55" stop-color="#62D6F5" stop-opacity=".16"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity="0"></stop></radialGradient><radialGradient id="s2" gradientUnits="userSpaceOnUse" cx="-514.1" cy="175.7" r="430"><stop offset="0" stop-color="#62D6F5" stop-opacity=".9"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity="0"></stop></radialGradient><radialGradient id="f3" gradientUnits="userSpaceOnUse" cx="710.5" cy="280.7" r="390"><stop offset="0" stop-color="#62D6F5" stop-opacity=".5"></stop><stop offset=".55" stop-color="#62D6F5" stop-opacity=".16"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity="0"></stop></radialGradient><radialGradient id="s3" gradientUnits="userSpaceOnUse" cx="710.5" cy="280.7" r="390"><stop offset="0" stop-color="#62D6F5" stop-opacity=".9"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity="0"></stop></radialGradient><radialGradient id="o1" gradientUnits="userSpaceOnUse" cx="243.7" cy="382.2" r="260"><stop offset="0" stop-color="#9FE8FF" stop-opacity="1"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity=".35"></stop></radialGradient><radialGradient id="o2" gradientUnits="userSpaceOnUse" cx="-514.1" cy="175.7" r="430"><stop offset="0" stop-color="#9FE8FF" stop-opacity="1"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity=".35"></stop></radialGradient><radialGradient id="o3" gradientUnits="userSpaceOnUse" cx="710.5" cy="280.7" r="390"><stop offset="0" stop-color="#9FE8FF" stop-opacity="1"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity=".35"></stop></radialGradient><linearGradient id="oD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FE8FF" stop-opacity="1"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity=".45"></stop></linearGradient><linearGradient id="beamO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#62D6F5" stop-opacity=".5"></stop><stop offset=".75" stop-color="#62D6F5" stop-opacity=".12"></stop><stop offset="1" stop-color="#62D6F5" stop-opacity=".02"></stop></linearGradient></defs>
+      <polygon ref="{{ cf1 }}" points="0,0 0,0 0,0" fill="url(#f1)" fill-opacity=".75" onMouseEnter="{{ hovIn1 }}" onMouseLeave="{{ hovOut1 }}" onClick="{{ pick0 }}" style="pointer-events:auto;cursor:pointer;transition:fill-opacity .3s ease"></polygon><polygon ref="{{ co1 }}" points="0,0 0,0 0,0" fill="none" stroke="url(#o1)" stroke-width="1.3" stroke-linejoin="round" opacity="0" style="pointer-events:none;transition:opacity .3s ease"></polygon><polyline ref="{{ cs1 }}" points="0,0 0,0 0,0" fill="none" stroke="url(#s1)" stroke-width=".9"></polyline><polygon ref="{{ cf2 }}" points="0,0 0,0 0,0" fill="url(#f2)" fill-opacity=".75" onMouseEnter="{{ hovIn2 }}" onMouseLeave="{{ hovOut2 }}" onClick="{{ pick1 }}" style="pointer-events:auto;cursor:pointer;transition:fill-opacity .3s ease"></polygon><polygon ref="{{ co2 }}" points="0,0 0,0 0,0" fill="none" stroke="url(#o2)" stroke-width="1.3" stroke-linejoin="round" opacity="0" style="pointer-events:none;transition:opacity .3s ease"></polygon><polyline ref="{{ cs2 }}" points="0,0 0,0 0,0" fill="none" stroke="url(#s2)" stroke-width=".9"></polyline><polygon ref="{{ cf3 }}" points="0,0 0,0 0,0" fill="url(#f3)" fill-opacity=".75" onMouseEnter="{{ hovIn3 }}" onMouseLeave="{{ hovOut3 }}" onClick="{{ pick2 }}" style="pointer-events:auto;cursor:pointer;transition:fill-opacity .3s ease"></polygon><polygon ref="{{ co3 }}" points="0,0 0,0 0,0" fill="none" stroke="url(#o3)" stroke-width="1.3" stroke-linejoin="round" opacity="0" style="pointer-events:none;transition:opacity .3s ease"></polygon><polyline ref="{{ cs3 }}" points="0,0 0,0 0,0" fill="none" stroke="url(#s3)" stroke-width=".9"></polyline>
+      <polygon ref="{{ ch1 }}" onMouseEnter="{{ hovIn1 }}" onMouseLeave="{{ hovOut1 }}" onClick="{{ pick0 }}" points="0,0" fill="#B9CDEB" stroke="#FFFFFF" stroke-width=".7" stroke-linejoin="round" style="pointer-events:auto;cursor:pointer"></polygon><polygon ref="{{ ct1 }}" onMouseEnter="{{ hovIn1 }}" onMouseLeave="{{ hovOut1 }}" onClick="{{ pick0 }}" points="0,0" fill="#FFFFFF" stroke="#DCE8FA" stroke-width=".6" stroke-linejoin="round" style="pointer-events:auto;cursor:pointer"></polygon><circle ref="{{ cl1 }}" r="1.7" fill="#62D6F5"></circle><polygon ref="{{ ch2 }}" onMouseEnter="{{ hovIn2 }}" onMouseLeave="{{ hovOut2 }}" onClick="{{ pick1 }}" points="0,0" fill="#B9CDEB" stroke="#FFFFFF" stroke-width=".7" stroke-linejoin="round" style="pointer-events:auto;cursor:pointer"></polygon><polygon ref="{{ ct2 }}" onMouseEnter="{{ hovIn2 }}" onMouseLeave="{{ hovOut2 }}" onClick="{{ pick1 }}" points="0,0" fill="#FFFFFF" stroke="#DCE8FA" stroke-width=".6" stroke-linejoin="round" style="pointer-events:auto;cursor:pointer"></polygon><circle ref="{{ cl2 }}" r="1.7" fill="#62D6F5"></circle><polygon ref="{{ ch3 }}" onMouseEnter="{{ hovIn3 }}" onMouseLeave="{{ hovOut3 }}" onClick="{{ pick2 }}" points="0,0" fill="#B9CDEB" stroke="#FFFFFF" stroke-width=".7" stroke-linejoin="round" style="pointer-events:auto;cursor:pointer"></polygon><polygon ref="{{ ct3 }}" onMouseEnter="{{ hovIn3 }}" onMouseLeave="{{ hovOut3 }}" onClick="{{ pick2 }}" points="0,0" fill="#FFFFFF" stroke="#DCE8FA" stroke-width=".6" stroke-linejoin="round" style="pointer-events:auto;cursor:pointer"></polygon><circle ref="{{ cl3 }}" r="1.7" fill="#62D6F5"></circle>
+      <g transform="translate(0 0)"><polygon points="403.7,485.1 447.4,459.9 485,481.6 476.5,525.7 441.3,546 412.2,529.2" fill="#fff" fill-opacity="0" onMouseEnter="{{ gIn1 }}" onMouseLeave="{{ gOut1 }}" style="pointer-events:auto;cursor:pointer"></polygon></g><g transform="translate(-440.2 52.8)"><polygon points="403.7,485.1 447.4,459.9 485,481.6 476.5,525.7 441.3,546 412.2,529.2" fill="#fff" fill-opacity="0" onMouseEnter="{{ gIn2 }}" onMouseLeave="{{ gOut2 }}" style="pointer-events:auto;cursor:pointer"></polygon></g><g transform="translate(-60.65 7)"><polygon points="-528.9,348.5 -528.9,322.5 -478.6,296.5 -405.6,350.3 -374,368.6 -374,410.6 -403.1,427.3 -438.9,400.4" fill="#fff" fill-opacity="0" onMouseEnter="{{ tIn }}" onMouseLeave="{{ tOut }}" style="pointer-events:auto;cursor:pointer"></polygon></g><g style="animation:droneMove 14s ease-in-out infinite"><g onMouseEnter="{{ dIn }}" onMouseLeave="{{ dOut }}" onClick="{{ dTap }}" style="pointer-events:auto;cursor:pointer;animation:droneBob 3s ease-in-out infinite"><g transform="{{ dDotTf }}"><circle cx="-38" cy="-2" r="20" fill="#62D6F5" fill-opacity=".22"></circle><circle cx="-38" cy="-2" r="13" fill="{{ dDotBg }}" stroke="#ffffff" stroke-width="2.6"></circle><path d="M-44,-2 H-32 M-38,-8 V4" stroke="#030A18" stroke-width="3.6" stroke-linecap="round"></path></g></g><polygon ref="{{ dEll }}" onMouseEnter="{{ dIn }}" onMouseLeave="{{ dOut }}" onClick="{{ pick3 }}" style="animation:droneScan 2.4s ease-in-out infinite;pointer-events:auto;cursor:pointer" stroke-width="1.2" stroke-opacity="0" points="-143.1,421.4 -161.4,428.2 -183.6,430.1 -206.3,426.8 -226.0,418.9 -239.7,407.5 -245.4,394.4 -242.1,381.6 -230.4,371.0 -212.0,364.2 -189.8,362.3 -167.1,365.6 -147.4,373.5 -133.7,384.9 -128.1,398.0 -131.4,410.8" fill="rgba(98,214,245,.08)" stroke="#9FE8FF"></polygon><polygon ref="{{ dBeam }}" onMouseEnter="{{ dIn }}" onMouseLeave="{{ dOut }}" onClick="{{ pick3 }}" points="-72.7,47.6 -244.5,396 -206,425 -160,428 -128.5,400" fill="url(#beamO)" fill-opacity=".75" stroke="url(#oD)" stroke-width="1.3" stroke-linejoin="round" stroke-opacity="0" style="pointer-events:auto;cursor:pointer;transition:fill-opacity .3s ease,stroke-opacity .3s ease"></polygon><g onMouseEnter="{{ dIn }}" onMouseLeave="{{ dOut }}" onClick="{{ pick3 }}" style="animation:droneBob 3s ease-in-out infinite;pointer-events:auto;cursor:pointer"><g><polygon points="-92.1,39.2 -67.9,53.2 -67.9,44.8 -92.1,30.8" fill="#B8D6FA" stroke="#CFE6FF" stroke-width="0.9" stroke-linejoin="round"></polygon><polygon points="-53.3,44.8 -67.9,53.2 -67.9,44.8 -53.3,36.4" fill="#9CC3F5" stroke="#CFE6FF" stroke-width="0.9" stroke-linejoin="round"></polygon><polygon points="-77.6,22.4 -53.3,36.4 -67.9,44.8 -92.1,30.8" fill="#E8F2FF" stroke="#CFE6FF" stroke-width="0.9" stroke-linejoin="round"></polygon><line x1="-72.7" y1="35.0" x2="-75.2" y2="11.2" stroke="#CFE6FF" stroke-width="1.2"></line><polygon points="-61.8,17.5 -68.0,19.9 -75.2,20.7 -82.4,19.9 -88.5,17.5 -92.6,14.0 -94.0,9.8 -92.6,5.6 -88.5,2.1 -82.4,-0.3 -75.2,-1.1 -68.0,-0.3 -61.8,2.1 -57.7,5.6 -56.3,9.8 -57.7,14.0" fill="rgba(207,230,255,.18)" stroke="#CFE6FF" stroke-width=".7"></polygon><line x1="-72.7" y1="35.0" x2="-36.4" y2="33.6" stroke="#CFE6FF" stroke-width="1.2"></line><polygon points="-23.0,39.9 -29.2,42.3 -36.4,43.1 -43.6,42.3 -49.7,39.9 -53.8,36.4 -55.2,32.2 -53.8,28.0 -49.7,24.5 -43.6,22.1 -36.4,21.3 -29.2,22.1 -23.0,24.5 -18.9,28.0 -17.5,32.2 -18.9,36.4" fill="rgba(207,230,255,.18)" stroke="#CFE6FF" stroke-width=".7"></polygon><line x1="-72.7" y1="35.0" x2="-109.1" y2="30.8" stroke="#CFE6FF" stroke-width="1.2"></line><polygon points="-95.8,37.1 -101.9,39.5 -109.1,40.3 -116.3,39.5 -122.5,37.1 -126.5,33.6 -128.0,29.4 -126.5,25.2 -122.5,21.7 -116.3,19.3 -109.1,18.5 -101.9,19.3 -95.8,21.7 -91.7,25.2 -90.3,29.4 -91.7,33.6" fill="rgba(207,230,255,.18)" stroke="#CFE6FF" stroke-width=".7"></polygon><line x1="-72.7" y1="35.0" x2="-70.3" y2="53.2" stroke="#CFE6FF" stroke-width="1.2"></line><polygon points="-57.0,59.5 -63.1,61.9 -70.3,62.7 -77.5,61.9 -83.7,59.5 -87.7,56.0 -89.2,51.8 -87.7,47.6 -83.7,44.1 -77.5,41.7 -70.3,40.9 -63.1,41.7 -57.0,44.1 -52.9,47.6 -51.5,51.8 -52.9,56.0" fill="rgba(207,230,255,.18)" stroke="#CFE6FF" stroke-width=".7"></polygon><circle cx="-67.9" cy="50.4" r="2.4" fill="#62D6F5" class="blink" style=""></circle></g></g></g>
+    <g aria-hidden="true" style="pointer-events:none"><polygon points="333.4,308.7 306.7,324.1 306.7,293.3 333.4,277.9" fill="#E8F4FF" style="filter:blur(7px)" opacity=".75"></polygon><polygon points="333.4,308.7 306.7,324.1 306.7,293.3 333.4,277.9" fill="#F6FAFF" stroke="#FFFFFF" stroke-width=".8" stroke-linejoin="round"></polygon><polygon points="333.4,296 306.7,311.4 306.7,309 333.4,293.6" fill="#C9D9F2"></polygon></g><g aria-hidden="true" transform="translate(94.5 -55) translate(363.5 351) scale(1.5) translate(-363.5 -351)" style="pointer-events:none"><circle cx="363.5" cy="345" r="9" fill="#FF4D4D" style="animation:fireBlink 1.6s linear infinite;filter:blur(3px)"></circle><polygon points="353,345.05 367,336.95 370.5,338.95 356.5,347.05" fill="#FFFFFF"></polygon><polygon points="367,336.95 370.5,338.95 370.5,356.95 367,354.95" fill="#AEBDD3"></polygon><polygon points="356.5,347.05 370.5,338.95 370.5,356.95 356.5,365.05" fill="#EEF3FA" stroke="#FFFFFF" stroke-width=".5" stroke-linejoin="round"></polygon><circle cx="363.5" cy="347.6" r="2.2" fill="#FF4D4D" style="animation:fireBlink 1.6s linear infinite"></circle><circle cx="363.5" cy="356.4" r="2.6" fill="none" stroke="#7F93B0" stroke-width=".8"></circle></g>
+    <g opacity="{{ aiBox }}" style="pointer-events:none;transition:opacity .25s ease"><rect x="182" y="550" width="28" height="46" rx="2" fill="rgba(255,196,77,.08)" stroke="#FFC44D" stroke-width="1.6"></rect><rect x="181.2" y="535" width="40" height="13" rx="2" fill="#FFC44D"></rect><text x="185" y="544.6" font-family="IBM Plex Mono, monospace" font-size="8.4" font-weight="500" fill="#1A1200">Persona</text></g><rect x="180" y="548" width="32" height="50" fill="#fff" fill-opacity="0" onMouseEnter="{{ aiIn }}" onMouseLeave="{{ aiOut }}" onClick="{{ aiTap }}" style="pointer-events:auto;cursor:pointer"></rect><g aria-hidden="true" transform="translate(196 590) scale(1.2)" style="pointer-events:none"><ellipse cx="1.5" cy="0.5" rx="7.5" ry="3.4" fill="#030A18" fill-opacity=".45"></ellipse><rect x="-3.1" y="-11" width="2.6" height="11.2" rx="1.1" fill="#9FB6DB"></rect><rect x="0.5" y="-11" width="2.6" height="11.2" rx="1.1" fill="#B9CDEB"></rect><rect x="-6" y="-20.5" width="2.2" height="10" rx="1.1" fill="#DCE8FA"></rect><rect x="3.8" y="-20.5" width="2.2" height="10" rx="1.1" fill="#B9CDEB"></rect><rect x="-4.3" y="-21.5" width="8.6" height="11.6" rx="2.4" fill="#F4F8FF"></rect><rect x="0" y="-21.5" width="4.3" height="11.6" rx="1.6" fill="#DCE8FA"></rect><rect x="-4.3" y="-16.4" width="8.6" height="1.6" fill="#62D6F5"></rect><circle cx="0" cy="-25" r="3.3" fill="#F4F8FF"></circle><path d="M-3.4,-25.4 A3.4,3.4 0 0 1 3.4,-25.4 L4.6,-25 L-3.4,-25 Z" fill="#1D335A"></path></g>
+    </svg>
+    <sc-if value="{{ cardOn }}" hint-placeholder-val="{{ false }}">
+      <div style="position:absolute;left:{{ card.left }};top:{{ card.top }};transform:{{ card.tf }};width:clamp(140px,17%,170px);pointer-events:none;z-index:2"><div style="transform:{{ cardSc }};opacity:{{ cardOp }};transform-origin:50% 100%;transition:opacity .22s ease,transform .38s cubic-bezier(.2,.9,.25,1.15);border-radius:12px;overflow:hidden;background:rgba(5,14,34,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(98,214,245,.35),0 18px 50px rgba(0,0,0,.5);font-family:'IBM Plex Mono',monospace;color:#fff;">
+        <div style="position:relative;aspect-ratio:{{ card.ar }};overflow:hidden;background:#020711">
+          <img src="{{ card.src }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ card.pos }};animation:{{ card.anim }};transform:scale({{ card.zoom }});transform-origin:{{ card.pos }};filter:{{ card.filter }}">
+          <div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px),linear-gradient(180deg,rgba(2,7,17,.55),rgba(2,7,17,0) 35%)"></div>
+          <sc-if value="{{ card.box }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:{{ card.bx }};top:{{ card.by }};width:{{ card.bw }};height:{{ card.bh }};box-shadow:inset 0 0 0 1.5px #62D6F5;border-radius:3px"></div></sc-if>
+          <span style="position:absolute;top:9px;left:10px;display:flex;align-items:center;gap:6px;font-size:10px;font-weight:500;letter-spacing:.03em;text-transform:uppercase"><span style="width:7px;height:7px;border-radius:50%;background:{{ card.dot }};box-shadow:0 0 8px {{ card.dot }}"></span>{{ card.live }}</span>
+        </div>
+        <div style="padding:8px 10px 10px;display:flex;flex-direction:column;gap:4px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:10.5px;font-weight:500;letter-spacing:.02em;text-transform:uppercase"><span>{{ card.name }}</span><span style="color:{{ card.badgeColor }};font-size:9.5px">{{ card.badge }}</span></div>
+          <div style="font-family:'Inter',system-ui,sans-serif;font-size:11.5px;letter-spacing:-0.1px;color:rgba(255,255,255,.72)">{{ card.sub }}</div>
+        </div>
+      </div></div>
+    </sc-if>
+    <sc-if value="{{ thumbsOn }}" hint-placeholder-val="{{ false }}">
+      <div style="position:absolute;left:50%;bottom:2%;transform:translateX(-50%);width:min(430px,54%);display:flex;align-items:center;gap:10px;z-index:1"><div style="flex:4 1 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px">
+        <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="4">
+          <button onMouseEnter="{{ t.enter }}" onMouseLeave="{{ t.leave }}" onClick="{{ t.click }}" style="position:relative;padding:0;border:0;cursor:pointer;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#020711;pointer-events:auto;box-shadow:inset 0 0 0 1px {{ t.ring }},0 10px 30px rgba(0,0,0,.45);transform:translateY({{ t.lift }});transition:transform .3s cubic-bezier(.2,.9,.25,1.15),box-shadow .25s">
+            <img src="{{ t.src }}" alt="{{ t.name }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ t.pos }};animation:{{ t.anim }};transform:scale({{ t.zoom }});transform-origin:{{ t.pos }};filter:{{ t.filter }};transition:filter .3s">
+            <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,7,17,0) 45%,rgba(2,7,17,.75)),repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px)"></span>
+            <span style="position:absolute;left:5px;right:5px;bottom:4px;display:flex;align-items:center;gap:4px;font-family:'IBM Plex Mono',monospace;font-size:8px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:#fff"><span style="width:5px;height:5px;border-radius:50%;background:#FF4D4D;box-shadow:0 0 6px #FF4D4D;flex:none"></span>{{ t.name }}</span>
+          </button>
+        </sc-for></div><span style="width:1px;align-self:stretch;margin:6px 0;background:rgba(143,184,255,.25);flex:none"></span><div style="flex:3 1 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px">
+          <sc-for list="{{ staff }}" as="p" hint-placeholder-count="3">
+            <button onMouseEnter="{{ p.enter }}" onMouseLeave="{{ p.leave }}" aria-label="{{ p.name }}" style="position:relative;padding:0;border:0;cursor:pointer;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#020711;pointer-events:auto;box-shadow:inset 0 0 0 1px {{ p.ring }},0 10px 30px rgba(0,0,0,.45);transform:translateY({{ p.lift }});transition:transform .3s cubic-bezier(.2,.9,.25,1.15),box-shadow .25s">
+              <img src="{{ p.src }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ p.pos }};filter:{{ p.filter }};transition:filter .3s">
+              <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,7,17,0) 45%,rgba(2,7,17,.8))"></span>
+              <span style="position:absolute;left:5px;right:5px;bottom:4px;display:flex;align-items:center;gap:4px;font-family:'IBM Plex Mono',monospace;font-size:8px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:#fff"><span style="width:5px;height:5px;border-radius:50%;background:#3DDC97;box-shadow:0 0 6px #3DDC97;flex:none"></span>{{ p.short }}</span>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ hsOn }}" hint-placeholder-val="{{ true }}">
+      <div style="position:absolute;inset:0;pointer-events:none">
+        <sc-for list="{{ hotspots }}" as="h" hint-placeholder-count="5">
+          <button onMouseEnter="{{ h.enter }}" onMouseLeave="{{ h.leave }}" onClick="{{ h.click }}" aria-label="{{ h.title }}" aria-expanded="{{ h.expanded }}" style="position:absolute;left:{{ h.left }};top:{{ h.top }};width:40px;height:40px;margin:-20px 0 0 -20px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;z-index:1;display:grid;place-items:center;-webkit-tap-highlight-color:transparent">
+            <span style="position:absolute;width:16px;height:16px;border-radius:50%;background:rgba(98,214,245,.35);animation:hsPulse 2.2s cubic-bezier(.2,.6,.3,1) infinite;animation-delay:{{ h.delay }}"></span>
+            <span style="position:relative;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;background:{{ h.dotBg }};box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 3px 10px rgba(0,0,0,.45);transition:background-color .2s,transform .2s;transform:scale({{ h.scale }})"><svg viewBox="0 0 10 10" width="9" height="9" style="display:block"><path d="M5 1.2V8.8M1.2 5H8.8" stroke="{{ h.plusColor }}" stroke-width="2.1" stroke-linecap="round"></path></svg></span>
+          </button>
+        </sc-for>
+        <sc-for list="{{ objDots }}" as="h" hint-placeholder-count="5">
+          <button onMouseEnter="{{ h.enter }}" onMouseLeave="{{ h.leave }}" onClick="{{ h.click }}" aria-label="{{ h.title }}" aria-expanded="{{ h.expanded }}" style="position:absolute;left:{{ h.left }};top:{{ h.top }};width:40px;height:40px;margin:-20px 0 0 -20px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;z-index:1;display:grid;place-items:center;-webkit-tap-highlight-color:transparent">
+            <span style="position:absolute;width:16px;height:16px;border-radius:50%;background:rgba(98,214,245,.35);animation:hsPulse 2.2s cubic-bezier(.2,.6,.3,1) infinite;animation-delay:{{ h.delay }}"></span>
+            <span style="position:relative;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;background:{{ h.dotBg }};box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 3px 10px rgba(0,0,0,.45);transition:background-color .2s,transform .2s;transform:scale({{ h.scale }})"><svg viewBox="0 0 10 10" width="9" height="9" style="display:block"><path d="M5 1.2V8.8M1.2 5H8.8" stroke="{{ h.plusColor }}" stroke-width="2.1" stroke-linecap="round"></path></svg></span>
+          </button>
+        </sc-for>
+        <sc-if value="{{ hsCardOn }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;left:{{ hsCard.left }};top:{{ hsCard.top }};transform:{{ hsCard.tf }};width:clamp(176px,22%,232px);pointer-events:none;z-index:4">
+            <div style="border-radius:14px;overflow:hidden;background:rgba(5,14,34,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(98,214,245,.4),0 18px 50px rgba(0,0,0,.5);color:#fff">
+              <sc-if value="{{ hsCard.hasImg }}" hint-placeholder-val="{{ false }}">
+                <div style="position:relative;aspect-ratio:{{ hsCard.ar }};overflow:hidden;background:#020711"><img src="{{ hsCard.img }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ hsCard.pos }}"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,7,17,0) 50%,rgba(2,7,17,.6))"></span></div>
+              </sc-if>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:11px 12px 12px">
+                <span style="width:30px;height:30px;border-radius:9px;flex:none;display:grid;place-items:center;background:rgba(98,214,245,.14)"><img src="icons/{{ hsCard.icon }}-l.svg" alt="" style="width:16px;height:16px"></span>
+                <span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-family:'Inter',system-ui,sans-serif;font-size:13.5px;font-weight:600;line-height:1.25;letter-spacing:-0.2px">{{ hsCard.title }}</span><span style="font-family:'Inter',system-ui,sans-serif;font-size:12px;line-height:1.3;color:rgba(255,255,255,.68)">{{ hsCard.sub }}</span></span>
+              </div>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+    </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;1100px&quot;,&quot;height&quot;:&quot;738px&quot;},&quot;selected&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:-1,&quot;tsType&quot;:&quot;number&quot;},&quot;hoverCard&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;thumbs&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;},&quot;camCards&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;hotspots&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;raster&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;},&quot;onSelect&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;any&quot;},&quot;onActive&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;any&quot;}}">
+class Component extends DCLogic {
+  refs = [1,2,3].flatMap(() => [React.createRef(), React.createRef()]);
+  outRefs = [1,2,3].map(() => React.createRef());
+  hov = [false, false, false, false];
+  state = { hi: -1, ci: -1, cv: false, hs: -1 };
+  prevHi = -1;
+  INFO = [
+    { name: 'Cam 02', place: 'Estacionamiento', tag: 'Vehículo 96%', src: 'assets/cam3.jpg', anim: 'camPan 7s ease-in-out infinite', ar: '1/1', noBox: true, pos: '0% 50%', zoom: 1, bx: '22%', by: '46%', bw: '26%', bh: '24%', at: [236.4, 377.5] },
+    { name: 'Cam 01', place: 'Acceso camiones', tag: 'Camión 98%', src: 'assets/cam1.jpg', anim: 'camPan 8s ease-in-out infinite', ar: '1/1', noBox: true, pos: '0% 50%', zoom: 1, bx: '52%', by: '38%', bw: '30%', bh: '34%', at: [-521.3, 171] },
+    { name: 'Cam 03', place: 'Perímetro oriente', tag: 'Persona 94%', src: 'assets/cam2.jpg', anim: 'camPan 9s ease-in-out infinite', ar: '1/1', noBox: true, pos: '0% 50%', zoom: 1, bx: '62%', by: '40%', bw: '12%', bh: '30%', at: [703.2, 276] },
+    { name: 'Dron A1', place: 'Patrulla aérea', tag: 'Zona despejada', src: 'assets/cam-dron.jpg', anim: 'camPan 14s ease-in-out infinite', ar: '1/1', noBox: true, pos: '0% 50%', zoom: 1, bx: '30%', by: '30%', bw: '38%', bh: '36%', at: [10, 30] },
+  ];
+  GUARDS = [
+    { name: 'Garita 1', sub: 'Valentina S. · Turno día 08–20 h', at: [444.4, 460], src: 'assets/guardia.jpg', pos: '50% 30%' },
+    { name: 'Garita 2', sub: 'Rodrigo P. · Control de acceso', at: [4.2, 512.7], src: 'assets/guardia-hombre.png', pos: '50% 22%' },
+  ];
+  HS = [
+    { title: 'Aseo industrial especializado', sub: 'Galpones y bodegas', at: [-505, 292], icon: 'clean', img: 'assets/aseo.jpg', pos: '50% 28%' },
+    { title: 'Controles de acceso y automatización', sub: 'Portería · barreras y lectura de patentes', at: [-150, 505], icon: 'access', img: 'assets/control-acceso.png', pos: '30% 50%' },
+    { title: 'Analítica con IA', sub: 'Detección de personas y vehículos', at: [250, 604], side: 'right', icon: 'camera', img: 'assets/cam-ia.jpg', pos: '50% 50%', ar: '3/2' },
+    { title: 'Alarmas de incendio', sub: 'Detección temprana y aviso de emergencia', at: [492, 318], icon: 'flame', img: 'assets/alarma-incendio.png', pos: '45% 45%' },
+    { title: 'Central de monitoreo 24/7', sub: 'Operadores verifican cada alerta', at: [320, 259], icon: 'shield', img: 'assets/central-monitoreo.png', pos: '50% 50%' },
+  ];
+  setHs(i, on, toggle) {
+    this.touch(on || (toggle && this.state.hs !== i));
+    this.setState(s => {
+      const next = toggle ? (s.hs === i ? -1 : i) : (on ? i : (s.hs === i ? -1 : s.hs));
+      return next >= 0 ? { hs: next, hi: -1 } : { hs: next };
+    });
+  }
+  auto = -1; userOn = false; lastLeave = 0; seq = [1, 0, 2, 3, 4, 5]; k = 0;
+  touch(on) {
+    this.userOn = on;
+    if (on) this.auto = -1; else this.lastLeave = performance.now();
+  }
+  autoStep() {
+    if (!this.props.hoverCard || this.userOn || performance.now() - this.lastLeave < 3000) return;
+    const seq = this.props.camCards === false ? [1, 0, 2, 3] : this.seq;
+    const i = seq[this.k % seq.length]; this.k++;
+    this.auto = i < 4 ? i : -1;
+    this.paintHL();
+    this.setState({ hi: i });
+  }
+  setGuard(j, on) { this.touch(on); this.paintHL(); if (this.props.hoverCard) this.setState(s => ({ hi: on ? 4 + j : (s.hi === 4 + j ? -1 : s.hi) })); }
+  setTruck(on) { this.touch(on); this.paintHL(); if (this.props.hoverCard) this.setState(s => ({ hi: on ? 6 : (s.hi === 6 ? -1 : s.hi) })); }
+  setHover(i, on) {
+    this.touch(on);
+    this.hov[i] = on; this.paintHL();
+    if (this.props.hoverCard) this.setState(s => ({ hi: on ? i : (s.hi === i ? -1 : s.hi) }));
+  }
+  paintHL() {
+    const sel = this.props.selected;
+    for (let i = 0; i < 3; i++) {
+      const on = this.hov[i] || sel === i || this.auto === i;
+      const pf = this.refs[i * 2].current, po = this.outRefs[i].current;
+      if (pf) pf.setAttribute('fill-opacity', on ? '1' : '.75');
+      if (po) po.setAttribute('opacity', on ? '1' : '0');
+    }
+    this.setDroneHL(this.hov[3] || sel === 3 || this.auto === 3);
+  }
+  componentDidUpdate() {
+    this.paintHL();
+    if (this.props.onModal) {
+      if (this.props.closeTick !== this.lastClose) { this.lastClose = this.props.closeTick; if (this.lastClose) { this.touch(false); this.modalKey = ''; this.setState({ hs: -1, hi: -1 }); return; } }
+      const md = this.modalData(); const key = md ? md.key : '';
+      if (key !== this.modalKey) { this.modalKey = key; this.props.onModal(md); }
+    }
+    const hi = this.state.hi;
+    if (this.prevHi === hi) return;
+    this.prevHi = hi;
+    if (hi >= 0 && hi < 4 && this.props.onActive) this.props.onActive(hi);
+    clearTimeout(this.cardT); cancelAnimationFrame(this.cardR);
+    const show = () => { this.setState({ ci: hi, cv: false }); this.cardR = requestAnimationFrame(() => { this.cardR = requestAnimationFrame(() => this.setState({ cv: true })); }); };
+    if (this.state.ci >= 0 && this.state.cv) {
+      this.setState({ cv: false });
+      this.cardT = setTimeout(() => (hi >= 0 ? show() : this.setState({ ci: -1 })), 200);
+    } else if (hi >= 0) show();
+    else this.setState({ ci: -1, cv: false });
+  }
+  modalData() {
+    const hs = this.state.hs, hi = this.state.hi;
+    if (hs >= 0) { const h = this.HS[hs]; return { key: 'hs' + hs, anim: 'none', img: h.img || '', hasImg: !!h.img, pos: h.pos || '50% 50%', title: h.title, sub: h.sub, icon: h.icon, live: 'Servicio', dot: '#62D6F5', badge: '', badgeColor: '#62D6F5' }; }
+    if (!this.userOn || hi < 0) return null;
+    if (hi === 6) return { key: 'hi6', anim: 'none', img: 'assets/aseo.jpg', hasImg: true, pos: '50% 28%', title: 'Aseo industrial', sub: 'Carmen R. · Galpones y bodegas', icon: 'clean', live: 'Aseo', dot: '#3DDC97', badge: 'En servicio', badgeColor: '#3DDC97' };
+    if (hi >= 4) { const g = this.GUARDS[hi - 4]; return { key: 'hi' + hi, anim: 'none', img: g.src, hasImg: true, pos: g.pos, title: g.name, sub: g.sub, icon: 'guard', live: 'Guardia', dot: '#3DDC97', badge: 'En servicio', badgeColor: '#3DDC97' }; }
+    const d = this.INFO[hi]; return { key: 'hi' + hi, img: d.src || 'assets/hero-industrial.jpg', hasImg: true, pos: '0% 50%', anim: d.anim || 'none', title: d.name + ' · ' + d.place, sub: d.tag, icon: hi === 3 ? 'radio' : 'camera', live: hi === 3 ? 'En vuelo' : 'En vivo', dot: '#FF4D4D', badge: 'IA activa', badgeColor: '#62D6F5' };
+  }
+  pick(i) { if (this.props.onSelect) this.props.onSelect(i); }
+  dBeam = React.createRef();
+  dEll = React.createRef();
+  setDrone(on) { this.setHover(3, on); }
+  setDroneHL(on) {
+    const b = this.dBeam.current, e = this.dEll.current;
+    if (b) { b.setAttribute('fill-opacity', on ? '1' : '.75'); b.setAttribute('stroke-opacity', on ? '1' : '0'); }
+    if (e) { e.setAttribute('stroke-opacity', on ? '.9' : '0'); e.setAttribute('fill', on ? 'rgba(98,214,245,.2)' : 'rgba(98,214,245,.08)'); }
+  }
+  camRefs = [1,2,3].map(() => ({ h: React.createRef(), t: React.createRef(), l: React.createRef() }));
+  cams = [
+    { base: [236.4,465.5], top: [236.4,377.5], v: [[61.9,178.5],[-164.9,166.6]], a: -18, b: 18, T: 7 },
+    { base: [-521.3,259], top: [-521.3,171], v: [[329.6,95.2],[412.1,0]], a: -28, b: 12, T: 8 },
+    { base: [703.2,364], top: [703.2,276], v: [[-288.5,71.4],[-370.9,-23.8]], a: -14, b: 24, T: 9 },
+  ];
+  drawCam(i, c, M) {
+    const r = this.camRefs[i];
+    const dx = M[0] - c.base[0], dy = M[1] - c.base[1];
+    let a = (dx / 24.25 + dy / 14) / 2, b = (dx / 24.25 - dy / 14) / 2;
+    const n = Math.hypot(a, b) || 1; a /= n; b /= n;
+    const w = (p, q) => [24.25 * (p + q), 14 * (p - q)];
+    const f = w(a * .42, b * .42), p = w(-b * .2, a * .2), H = 6;
+    const C = c.top;
+    const top = [[1,1],[1,-1],[-1,-1],[-1,1]].map(([s1, s2]) => [C[0] + s1 * f[0] + s2 * p[0], C[1] + s1 * f[1] + s2 * p[1]]);
+    const all = top.concat(top.map(q => [q[0], q[1] + H]));
+    const pts = all.slice().sort((u, v) => u[0] - v[0] || u[1] - v[1]);
+    const cr = (o, u, v) => (u[0] - o[0]) * (v[1] - o[1]) - (u[1] - o[1]) * (v[0] - o[0]);
+    const lo = [], up = [];
+    for (const q of pts) { while (lo.length > 1 && cr(lo[lo.length - 2], lo[lo.length - 1], q) <= 0) lo.pop(); lo.push(q); }
+    for (const q of pts.slice().reverse()) { while (up.length > 1 && cr(up[up.length - 2], up[up.length - 1], q) <= 0) up.pop(); up.push(q); }
+    const hull = lo.slice(0, -1).concat(up.slice(0, -1));
+    const s = q => q[0].toFixed(1) + ',' + q[1].toFixed(1);
+    const lens = [C[0] + f[0], C[1] + f[1] + H / 2];
+    if (r.h.current) r.h.current.setAttribute('points', hull.map(s).join(' '));
+    if (r.t.current) r.t.current.setAttribute('points', top.map(s).join(' '));
+    if (r.l.current) { r.l.current.setAttribute('cx', lens[0].toFixed(1)); r.l.current.setAttribute('cy', lens[1].toFixed(1)); }
+    return lens;
+  }
+  componentDidMount() {
+    const t0 = performance.now();
+    const tick = (now) => {
+      const t = (now - t0) / 1000;
+      this.cams.forEach((c, i) => {
+        const th = (c.a + (c.b - c.a) * (1 - Math.cos(2 * Math.PI * t / c.T)) / 2) * Math.PI / 180;
+        const co = Math.cos(th), si = Math.sin(th);
+        const P = c.v.map(([x, y]) => [c.base[0] + x * co - y * si, c.base[1] + x * si + y * co]);
+        const f = p => p[0].toFixed(1) + ',' + p[1].toFixed(1);
+        const M = [(P[0][0] + P[1][0]) / 2, (P[0][1] + P[1][1]) / 2];
+        const L = f(this.drawCam(i, c, M));
+        const pf = this.refs[i * 2].current, ps = this.refs[i * 2 + 1].current;
+        if (pf) pf.setAttribute('points', `${L} ${f(P[0])} ${f(P[1])}`);
+        const po = this.outRefs[i].current;
+        if (po) po.setAttribute('points', `${L} ${f(P[0])} ${f(P[1])}`);
+        if (ps) ps.setAttribute('points', `${f(P[0])} ${L} ${f(P[1])}`);
+      });
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+    this.paintHL();
+    this.preloaded = ['assets/cam1.jpg', 'assets/cam2.jpg', 'assets/cam3.jpg', 'assets/cam-dron.jpg', 'assets/guardia.jpg', 'assets/guardia-hombre.png', 'assets/central-monitoreo.png', 'assets/cam-ia.jpg', 'assets/aseo.jpg', 'assets/aseo-wide.jpg', 'assets/hero-industrial.jpg'].map(src => { const im = new Image(); im.decoding = 'async'; im.src = src; if (im.decode) im.decode().catch(() => {}); return im; });
+    this.lastLeave = performance.now() - 1800;
+    this.autoInt = setInterval(() => this.autoStep(), 3600);
+  }
+  componentWillUnmount() { cancelAnimationFrame(this.raf); clearInterval(this.autoInt); }
+  renderVals() {
+    const r = this.refs;
+    const c = this.camRefs;
+    const hsArr = this.HS.map((h, i) => {
+      const on = this.state.hs === i;
+      return { title: h.title, left: ((h.at[0] + 780) / 1640 * 100).toFixed(2) + '%', top: ((h.at[1] + 200) / 1100 * 100).toFixed(2) + '%', delay: (i * 0.4) + 's', expanded: on ? 'true' : 'false',
+        dotBg: on ? '#ffffff' : '#62D6F5', plusColor: on ? '#0A1730' : '#030A18', scale: on ? 1.15 : 1,
+        enter: () => { if (window.matchMedia('(hover: hover)').matches) this.setHs(i, true); },
+        leave: () => { if (window.matchMedia('(hover: hover)').matches) this.setHs(i, false); },
+        click: () => this.setHs(i, false, true) };
+    });
+    { const on = this.state.hi === 6; Object.assign(hsArr[0], { expanded: on ? 'true' : 'false', dotBg: on ? '#ffffff' : '#62D6F5', plusColor: on ? '#0A1730' : '#030A18', scale: on ? 1.15 : 1,
+      enter: () => { if (window.matchMedia('(hover: hover)').matches) this.setTruck(true); }, leave: () => { if (window.matchMedia('(hover: hover)').matches) this.setTruck(false); },
+      click: () => { const o = this.state.hi !== 6; this.setState({ hs: -1 }); this.setTruck(o); } }); }
+    const hc = this.HS[Math.max(0, this.state.hs)];
+    const hlx = (hc.at[0] + 780) / 1640 * 100, hty = (hc.at[1] + 200) / 1100 * 100;
+    const htx = hlx < 30 ? '-12%' : hlx > 68 ? '-88%' : '-50%';
+    const hov = () => window.matchMedia('(hover: hover)').matches;
+    const dot = (key, at, i, on, enter, leave, click) => ({ title: key, left: ((at[0] + 780) / 1640 * 100).toFixed(2) + '%', top: ((at[1] + 200) / 1100 * 100).toFixed(2) + '%', delay: (i * 0.35 + 0.2) + 's', expanded: on ? 'true' : 'false', dotBg: on ? '#ffffff' : '#62D6F5', plusColor: on ? '#0A1730' : '#030A18', scale: on ? 1.15 : 1,
+      enter: () => { if (hov()) enter(); }, leave: () => { if (hov()) leave(); }, click });
+    const camTap = i => () => { const on = this.state.hi !== i; this.setState({ hs: -1 }); this.setHover(i, on); };
+    const gTap = j => () => { const on = this.state.hi !== 4 + j; this.setState({ hs: -1 }); this.setGuard(j, on); };
+    const objDots = [
+      dot('Cam 02 · Estacionamiento', [236.4, 346], 0, this.state.hi === 0, () => this.setHover(0, true), () => this.setHover(0, false), camTap(0)),
+      dot('Cam 01 · Acceso camiones', [-521.3, 140], 1, this.state.hi === 1, () => this.setHover(1, true), () => this.setHover(1, false), camTap(1)),
+      dot('Cam 03 · Perímetro oriente', [703.2, 245], 2, this.state.hi === 2, () => this.setHover(2, true), () => this.setHover(2, false), camTap(2)),
+      dot('Garita 1', [444.4, 438], 3, this.state.hi === 4, () => this.setGuard(0, true), () => this.setGuard(0, false), gTap(0)),
+      dot('Garita 2', [4.2, 490], 4, this.state.hi === 5, () => this.setGuard(1, true), () => this.setGuard(1, false), gTap(1))
+    ];
+    return { hotspots: hsArr, objDots, dDotBg: this.state.hi === 3 ? '#ffffff' : '#62D6F5', dDotTf: this.props.raster ? 'translate(-38 -2) scale(1.9) translate(38 2)' : 'translate(0 0)', dTap: () => { const on = this.state.hi !== 3; this.setState({ hs: -1 }); this.setDrone(on); }, aiBox: this.state.hs === 2 ? 1 : 0, aiIn: () => { if (hov()) this.setHs(2, true); }, aiOut: () => { if (hov()) this.setHs(2, false); }, aiTap: () => this.setHs(2, false, true), hsOn: this.props.hotspots !== false, hsCardOn: this.state.hs >= 0 && !this.props.onModal,
+      hsCard: { ...hc, ar: hc.ar || '16/9', hasImg: !!hc.img, left: hlx.toFixed(2) + '%', top: hty.toFixed(2) + '%', tf: hc.side === 'right' ? 'translate(26px, -50%)' : hty < 42 ? 'translate(' + htx + ', 24px)' : 'translate(' + htx + ', calc(-100% - 24px))' },
+      baseSrc: this.props.raster ? 'assets/hero-iso-m.jpg' : 'assets/hero-iso.svg',
+      cf1: r[0], cs1: r[1], cf2: r[2], cs2: r[3], cf3: r[4], cs3: r[5],
+      co1: this.outRefs[0], co2: this.outRefs[1], co3: this.outRefs[2],
+      hovIn1: () => this.setHover(0, true), hovOut1: () => this.setHover(0, false),
+      hovIn2: () => this.setHover(1, true), hovOut2: () => this.setHover(1, false),
+      hovIn3: () => this.setHover(2, true), hovOut3: () => this.setHover(2, false),
+      thumbsOn: !!this.props.thumbs,
+      thumbs: [1, 0, 2, 3].map(i => {
+        const d = this.INFO[i], on = this.state.hi === i;
+        return { name: d.name, src: d.src || 'assets/hero-industrial.jpg', anim: d.anim || 'none', pos: d.pos, zoom: d.zoom, ring: on ? 'rgba(98,214,245,.9)' : 'rgba(143,184,255,.25)', lift: on ? '-4px' : '0px', filter: on ? 'grayscale(0) contrast(1.05) brightness(.95)' : 'grayscale(1) contrast(1.1) brightness(.7)',
+          enter: () => (i === 3 ? this.setDrone(true) : this.setHover(i, true)),
+          leave: () => (i === 3 ? this.setDrone(false) : this.setHover(i, false)),
+          click: () => this.pick(i) };
+      }),
+      staff: [
+        { short: '1', name: 'Valentina S.', src: 'assets/guardia.jpg', pos: '50% 25%', hi: 4, enter: () => this.setGuard(0, true), leave: () => this.setGuard(0, false) },
+        { short: '2', name: 'Rodrigo P.', src: 'assets/guardia-hombre.png', pos: '50% 20%', hi: 5, enter: () => this.setGuard(1, true), leave: () => this.setGuard(1, false) },
+        { short: 'Aseo', name: 'Aseo industrial', src: 'assets/aseo.jpg', pos: '50% 30%', hi: 6, enter: () => this.setTruck(true), leave: () => this.setTruck(false) },
+      ].map(p => { const on = this.state.hi === p.hi; return { ...p, ring: on ? 'rgba(61,220,151,.9)' : 'rgba(143,184,255,.25)', lift: on ? '-4px' : '0px', filter: on ? 'none' : 'grayscale(1) brightness(.7)' }; }),
+      cardOn: !!this.props.hoverCard && this.state.ci >= 0 && this.props.camCards !== false && !this.props.onModal,
+      cardOp: this.state.cv ? 1 : 0,
+      cardSc: this.state.cv ? 'translateY(0px) scale(1)' : 'translateY(10px) scale(.94)',
+      card: (() => {
+        const hi = Math.max(0, this.state.ci);
+        const d = hi === 6
+          ? { name: 'Aseo', sub: 'Carmen R. · Galpones y bodegas', at: [-505, 292], src: 'assets/aseo.jpg', pos: '50% 28%', zoom: 1, filter: 'saturate(.85) brightness(.92)', box: false, ar: '16/10', anim: 'none', live: 'Aseo', dot: '#3DDC97', badge: 'En servicio', badgeColor: '#3DDC97' }
+          : hi >= 4
+          ? { ...this.GUARDS[hi - 4], zoom: 1, filter: 'saturate(.85) brightness(.92)', box: false, ar: '16/10', anim: 'none', live: 'Guardia', dot: '#3DDC97', badge: 'En servicio', badgeColor: '#3DDC97' }
+          : { ...this.INFO[hi], sub: this.INFO[hi].place + ' · ' + this.INFO[hi].tag, src: this.INFO[hi].src || 'assets/hero-industrial.jpg', anim: this.INFO[hi].anim || 'none', ar: this.INFO[hi].ar || '16/10', filter: this.INFO[hi].src ? 'none' : 'grayscale(.75) contrast(1.15) brightness(.8)', box: !this.INFO[hi].noBox, live: 'En vivo', dot: '#FF4D4D', badge: 'IA activa', badgeColor: '#62D6F5' };
+        const lx = (d.at[0] + 780) / 1640 * 100, ty = (d.at[1] + 200) / 1100 * 100;
+        const tx = lx < 30 ? '-8%' : lx > 70 ? '-92%' : '-50%';
+        if (hi === 3) return { ...d, left: ((100 + 780) / 1640 * 100).toFixed(2) + '%', top: ((-80 + 200) / 1100 * 100).toFixed(2) + '%', tf: 'none' };
+        return { ...d, left: lx.toFixed(2) + '%', top: ty.toFixed(2) + '%', tf: ty < 45 ? `translate(${tx}, 18px)` : `translate(${tx}, calc(-100% - 14px))` };
+      })(),
+      tIn: () => this.setTruck(true), tOut: () => this.setTruck(false),
+      gIn1: () => this.setGuard(0, true), gOut1: () => this.setGuard(0, false),
+      gIn2: () => this.setGuard(1, true), gOut2: () => this.setGuard(1, false),
+      pick0: () => this.pick(0), pick1: () => this.pick(1), pick2: () => this.pick(2), pick3: () => this.pick(3),
+      dBeam: this.dBeam, dEll: this.dEll, dIn: () => this.setDrone(true), dOut: () => this.setDrone(false),
+      ch1: c[0].h, ct1: c[0].t, cl1: c[0].l, ch2: c[1].h, ct2: c[1].t, cl2: c[1].l, ch3: c[2].h, ct3: c[2].t, cl3: c[2].l };
+  }
+}
+</script>
+</body>
+</html>
