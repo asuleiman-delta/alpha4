@@ -19,6 +19,10 @@
 @keyframes gridMove{0%{background-position:0 0}100%{background-position:32px 32px}}
 @keyframes ringPulse{0%{transform:scale(.55);opacity:0}15%{opacity:1}100%{transform:scale(2.3);opacity:0}}
 @keyframes radarSpin{to{transform:rotate(360deg)}}
+@keyframes mqLeft{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media (prefers-reduced-motion: reduce){.a4-mqx{animation:none!important}.a4-mqx-wrap{overflow-x:auto!important}}
+@keyframes tpA{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes tpB{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:#fff;color:#0A1730;font-family:"Inter",system-ui,sans-serif;font-feature-settings:"cv08","cv13","cv12","ss03";-webkit-font-smoothing:antialiased}
@@ -70,8 +74,9 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   </div>
 </sc-if>
 
+<sc-if value="{{ heroOld }}" hint-placeholder-val="{{ false }}">
 <section id="top" data-screen-label="01 Hero Nosotros" style="position:relative;overflow:hidden;background:#030A18;color:#fff;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end">
-  <img src="assets/central-modulos.png" alt="Central de monitoreo Alpha4 con operadores" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 45%;animation:kenBurns 24s ease-in-out infinite alternate">
+  <img src="assets/central-modulos.jpg" alt="Central de monitoreo Alpha4 con operadores" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 45%;animation:kenBurns 24s ease-in-out infinite alternate">
   <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,24,.92) 0%,rgba(3,10,24,.66) 40%,rgba(3,10,24,.12) 76%),linear-gradient(180deg,rgba(3,10,24,.6) 0%,rgba(3,10,24,0) 30%,rgba(3,10,24,.25) 60%,rgba(3,10,24,.9) 100%)"></div>
   <div style="position:relative;width:100%;max-width:1400px;margin:0 auto;padding:124px clamp(20px,4vw,60px) clamp(44px,5vw,72px)">
     <div style="max-width:620px;display:flex;flex-direction:column;gap:clamp(14px,1.4vw,20px)">
@@ -82,6 +87,46 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     </div>
   </div>
 </section>
+</sc-if>
+
+<sc-if value="{{ heroNew }}" hint-placeholder-val="{{ true }}">
+<section id="top" data-screen-label="01 Hero Nosotros · Equipo" style="position:relative;overflow:hidden;background:#030A18;color:#fff;min-height:{{ heroMinH }};display:flex;flex-direction:column">
+  <sc-if value="{{ heroWide }}" hint-placeholder-val="{{ true }}">
+    <img src="assets/hero-servicios/equipo-alpha4-noche-v2.jpg" alt="Equipo de Alpha4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 18%">
+    <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,24,.92) 0%,rgba(3,10,24,.7) 34%,rgba(3,10,24,.15) 58%,rgba(3,10,24,0) 72%),linear-gradient(180deg,rgba(3,10,24,.55) 0%,rgba(3,10,24,0) 22%,rgba(3,10,24,0) 62%,rgba(3,10,24,.85) 100%)"></div>
+  </sc-if>
+  <div style="position:relative;flex:1;width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px);display:flex;flex-direction:column">
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,1.4vw,20px);padding:{{ heroTextPad }};max-width:580px">
+      <div data-hero="1" style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#8FB8FF">Nosotros</div>
+      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,4vw,58px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">La tecnología protege. <strong style="font-weight:600">El equipo hace la diferencia</strong></h1>
+      <p data-hero="1" style="margin:0;max-width:500px;font-size:clamp(16px,1.3vw,18px);line-height:1.42;letter-spacing:-0.4px;color:rgba(255,255,255,.8);text-wrap:pretty">Somos una empresa de seguridad y servicios industriales con un equipo multidisciplinario, roles definidos y supervisión permanente.</p>
+      <img data-hero="1" src="assets/10-anos-white.png" alt="10 años, líderes en calidad y servicio" style="height:clamp(48px,5vw,62px);width:auto;align-self:flex-start;margin-top:8px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))">
+    </div>
+    <sc-if value="{{ heroNarrow }}" hint-placeholder-val="{{ false }}">
+      <div style="position:relative;margin:0 calc(-1 * clamp(20px,4vw,60px));aspect-ratio:4/3;overflow:hidden">
+        <img src="assets/hero-servicios/equipo-alpha4-noche-v2.jpg" alt="Equipo de Alpha4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 30%">
+        <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,#030A18 0%,rgba(3,10,24,0) 22%,rgba(3,10,24,0) 70%,#030A18 100%)"></span>
+      </div>
+    </sc-if>
+    <div data-hero="1">
+      <div class="a4-mqx-wrap" style="position:relative;margin:{{ mqMargin }};padding:6px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)">
+        <div class="a4-mqx" style="display:flex;width:max-content;animation:mqLeft 46s linear infinite" style-hover="animation-play-state:paused">
+          <ul aria-label="Nuestros servicios" style="list-style:none;margin:0;padding:0;display:flex">
+            <sc-for list="{{ teamSvcs }}" as="c" hint-placeholder-count="6">
+              <li style="flex:none;display:flex;align-items:center;gap:10px;height:58px;margin-right:10px;padding:0 18px 0 10px;border-radius:16px;background:rgba(10,27,61,.8);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 14px 34px rgba(0,0,0,.35);white-space:nowrap"><span style="width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;background:#2F6FE4;box-shadow:inset 0 1px 0 rgba(255,255,255,.2)"><img src="icons/{{ c.icon }}-w.svg" alt="" style="width:19px;height:19px"></span><span style="font-size:15px;font-weight:500;letter-spacing:-0.2px;color:#fff">{{ c.title }}</span></li>
+            </sc-for>
+          </ul>
+          <ul aria-hidden="true" style="list-style:none;margin:0;padding:0;display:flex">
+            <sc-for list="{{ teamSvcs }}" as="c" hint-placeholder-count="6">
+              <li style="flex:none;display:flex;align-items:center;gap:10px;height:58px;margin-right:10px;padding:0 18px 0 10px;border-radius:16px;background:rgba(10,27,61,.8);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 14px 34px rgba(0,0,0,.35);white-space:nowrap"><span style="width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;background:#2F6FE4;box-shadow:inset 0 1px 0 rgba(255,255,255,.2)"><img src="icons/{{ c.icon }}-w.svg" alt="" style="width:19px;height:19px"></span><span style="font-size:15px;font-weight:500;letter-spacing:-0.2px;color:#fff">{{ c.title }}</span></li>
+            </sc-for>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</sc-if>
 
 <section data-screen-label="02 Cifras" style="border-bottom:1px solid #EDF0F4">
   <div data-count-trigger="1" style="max-width:1400px;margin:0 auto;padding:clamp(22px,2.6vw,32px) clamp(20px,4vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(max(150px,calc(25% - 24px)),1fr));gap:20px 24px">
@@ -108,7 +153,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       </div>
     </div>
     <figure data-reveal="1" data-delay="120" style="position:relative;margin:0;border-radius:28px;overflow:hidden;aspect-ratio:{{ histAr }};background:#0A1A3E;box-shadow:0 30px 70px rgba(10,23,48,.18)">
-      <img src="assets/equipo-terreno.png" alt="Equipo Alpha4 en terreno" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%">
+      <img src="assets/equipo-terreno.jpg" alt="Equipo Alpha4 en terreno" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%">
       <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,24,0) 45%,rgba(3,10,24,.78) 100%)"></span>
       <figcaption style="position:absolute;left:clamp(12px,1.6vw,20px);right:clamp(12px,1.6vw,20px);bottom:clamp(12px,1.6vw,20px);display:flex;align-items:flex-end;justify-content:space-between;gap:10px">
         <div style="display:flex;align-items:center;gap:10px;min-width:0;padding:8px 14px 8px 8px;border-radius:16px;background:rgba(3,10,24,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);color:#fff">
@@ -197,6 +242,55 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
             </div>
           </div>
         </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonios" data-screen-label="05b Testimonios" aria-roledescription="carrusel" aria-label="Testimonios de clientes" style="padding:clamp(88px,10vw,140px) 0 0">
+  <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px)">
+    <div data-reveal="1" style="display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:clamp(32px,4vw,56px)">
+      <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#416180">Testimonios</div>
+      <h2 style="margin:0;max-width:860px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Lo que dicen quienes confían en nosotros</h2>
+    </div>
+
+    <div data-reveal="1" onMouseEnter="{{ tEnter }}" onMouseLeave="{{ tLeave }}" onFocus="{{ tEnter }}" onBlur="{{ tLeave }}" onTouchStart="{{ tTouchStart }}" onTouchEnd="{{ tTouchEnd }}" style="overflow:hidden;margin:-8px;padding:8px">
+      <div aria-live="{{ tLive }}" style="display:flex;gap:{{ tGap }}px;transform:translate3d({{ tShift }},0,0);transition:{{ tTrans }}">
+        <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="2">
+          <figure role="group" aria-roledescription="testimonio" aria-label="{{ t.pos }}" aria-hidden="{{ t.hidden }}" style="flex:0 0 {{ t.cardW }};min-width:0;margin:0;display:flex;flex-direction:column;gap:clamp(20px,2.2vw,28px);padding:clamp(22px,2.6vw,36px);border-radius:24px;background:#F3F5F8;opacity:{{ t.op }};transition:opacity .5s">
+            <svg aria-hidden="true" viewBox="0 0 62 46" style="display:block;width:clamp(52px,4.4vw,64px);height:auto;flex:none"><path d="M0 46V22L14 2h11L15 20h11v26Z M36 46V22L50 2h11L51 20h11v26Z" fill="#2F6FE4"></path></svg>
+            <blockquote style="margin:0;flex:1;font-size:clamp(16px,1.35vw,19px);line-height:1.5;letter-spacing:-0.3px;color:rgba(10,23,48,.84);text-wrap:pretty">{{ t.quote }}”.</blockquote>
+            <figcaption style="display:flex;align-items:center;gap:16px;padding-top:clamp(18px,2vw,24px);border-top:1px solid #E1E6ED">
+              <sc-if value="{{ t.hasLogo }}" hint-placeholder-val="{{ true }}"><span style="width:clamp(92px,8vw,112px);height:clamp(56px,4.6vw,64px);flex:none;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px #E3E8EF;display:grid;place-items:center;padding:10px 12px;overflow:hidden"><img src="{{ t.logo }}" alt="Logo {{ t.company }}" loading="lazy" style="max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block"></span></sc-if>
+              <sc-if value="{{ t.noLogo }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width:44px;height:44px;flex:none;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1px #E3E8EF;display:grid;place-items:center;font-family:'Rubik',sans-serif;font-weight:600;font-size:13px;letter-spacing:.01em;color:#1D335A">{{ t.initials }}</span></sc-if>
+              <span style="display:flex;flex-direction:column;gap:4px;min-width:0">
+                <span style="font-size:clamp(17px,1.4vw,19px);font-weight:500;line-height:1.2;letter-spacing:-0.4px;color:#0A1730">{{ t.company }}</span>
+                <span style="font-size:13px;line-height:1.35;letter-spacing:-0.1px;color:rgba(10,23,48,.58)">{{ t.person }} · {{ t.role }}</span>
+              </span>
+            </figcaption>
+          </figure>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-top:clamp(20px,2.4vw,28px)">
+      <div style="display:flex;align-items:center;flex-wrap:wrap;min-width:0;margin-left:-7px">
+        <sc-for list="{{ tDots }}" as="d" hint-placeholder-count="12">
+          <button type="button" onClick="{{ d.go }}" aria-label="{{ d.label }}" aria-current="{{ d.cur }}" style="position:relative;width:{{ d.bw }};height:24px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:width .35s cubic-bezier(.25,0,0,1)">
+            <span style="position:relative;display:block;width:{{ d.w }};transition:width .35s cubic-bezier(.25,0,0,1);height:6px;border-radius:6px;overflow:hidden;background:{{ d.bg }}">
+              <sc-if value="{{ d.on }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;inset:0;border-radius:6px;background:#2F6FE4;transform-origin:0 50%;animation:{{ d.anim }}"></span></sc-if>
+            </span>
+          </button>
+        </sc-for>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;margin-left:auto">
+        <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;letter-spacing:.02em;color:rgba(10,23,48,.6);margin-right:6px;white-space:nowrap">{{ tCount }}</span>
+        <button type="button" onClick="{{ tTogglePlay }}" aria-label="{{ tPlayLabel }}" style="width:48px;height:48px;border:0;border-radius:12px;cursor:pointer;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 1px #E3E8EF;transition:background-color .15s" style-hover="background-color:#F3F5F8">
+          <sc-if value="{{ tPlaying }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><rect x="3.5" y="2.5" width="3" height="11" rx="1" fill="#0A1730"></rect><rect x="9.5" y="2.5" width="3" height="11" rx="1" fill="#0A1730"></rect></svg></sc-if>
+          <sc-if value="{{ tStopped }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M5 2.8v10.4a.8.8 0 0 0 1.2.7l8.4-5.2a.8.8 0 0 0 0-1.4L6.2 2.1A.8.8 0 0 0 5 2.8Z" fill="#0A1730"></path></svg></sc-if>
+        </button>
+        <button type="button" onClick="{{ tPrev }}" aria-label="Testimonio anterior" style="width:48px;height:48px;border:0;border-radius:12px;cursor:pointer;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 1px #E3E8EF;transition:background-color .15s,transform .15s" style-hover="background-color:#F3F5F8" style-active="transform:scale(.94)"><img src="icons/chevleft-n.svg" alt="" style="width:18px;height:18px"></button>
+        <button type="button" onClick="{{ tNext }}" aria-label="Testimonio siguiente" style="width:48px;height:48px;border:0;border-radius:12px;cursor:pointer;display:grid;place-items:center;background:#0B1F44;transition:background-color .15s,transform .15s" style-hover="background-color:#17336A" style-active="transform:scale(.94)"><img src="icons/chevright-w.svg" alt="" style="width:18px;height:18px"></button>
       </div>
     </div>
   </div>
@@ -338,9 +432,9 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   </div>
 </aside>
 </x-dc>
-<script type="text/x-dc" data-dc-script>
+<script type="text/x-dc" data-dc-script data-props='{"heroVariant":{"editor":"enum","options":["Equipo","Original"],"default":"Equipo"}}'>
 class Component extends DCLogic {
-  state = { w: (typeof window !== 'undefined' && window.innerWidth) || 1440, scrolled: false, past: false, menu: false, panel: false, hov: -1, countP: 0, sentPanel: false };
+  state = { w: (typeof window !== 'undefined' && window.innerWidth) || 1440, scrolled: false, past: false, menu: false, panel: false, hov: -1, countP: 0, sentPanel: false, ti: 0, tPlay: true, tHov: false };
 
   componentDidMount() {
     this.reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -358,7 +452,14 @@ class Component extends DCLogic {
     window.addEventListener('keydown', this.onKey);
     this.onResize(); this.onScroll();
     this.io = true; this.poll = setInterval(this.check, 400); this.scan();
-    if (this.reduce) { this.setState({ countP: 1 }); return; }
+    this.tEl = 0;
+    this.tTick = setInterval(() => {
+      const s = this.state;
+      if (!s.tPlay || s.tHov || s.panel || document.hidden) return;
+      this.tEl += 100;
+      if (this.tEl >= this.T_DUR) this.tStep(1);
+    }, 100);
+    if (this.reduce) { this.setState({ countP: 1, tPlay: false }); return; }
     document.querySelectorAll('[data-hero]').forEach((el, i) => {
       el.animate([{ opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 1000, delay: 120 + i * 90, easing: 'cubic-bezier(.25,0,0,1)', fill: 'backwards' });
     });
@@ -366,7 +467,7 @@ class Component extends DCLogic {
   componentDidUpdate() { this.scan(); document.body.style.overflow = (this.state.panel || this.state.menu) ? 'hidden' : ''; }
   componentWillUnmount() {
     window.removeEventListener('resize', this.onResize); window.removeEventListener('scroll', this.onScroll); window.removeEventListener('keydown', this.onKey);
-    clearInterval(this.poll);
+    clearInterval(this.poll); clearInterval(this.tTick);
   }
   scan() {
     if (!this.io) return;
@@ -409,6 +510,79 @@ class Component extends DCLogic {
     const el = document.getElementById(id); if (!el) return;
     window.scrollTo({ top: id === 'top' ? 0 : el.getBoundingClientRect().top + window.scrollY - 72, behavior: this.reduce ? 'auto' : 'smooth' });
   };
+
+  T_DUR = 6500;
+  T_DATA = [
+    ['Alpha 4 ha demostrado ser una empresa seria y confiable. Gracias a su servicio se han podido prevenir potenciales robos en los espacios vigilados por ellos.', 'Recadero Ossa', 'Gerente General', 'WAPRI', 'assets/testimonios/wapri.png', 'W'],
+    ['En los tiempos que se viven, han logrado un aporte a la tranquilidad del proyecto y a quienes lo dirigimos.', 'Aníbal Vial', 'Gerente General', 'Agrícola Los Culenes', '', 'LC'],
+    ['Tras muchos intentos y desilusiones con empresas de alarmas tradicionales, dimos con Alpha 4, un aliado muy importante en la seguridad de nuestra empresa. Recomendado al 100%.', 'Benjamin Kunstmann', 'Gerente de Planta', 'Kunstmann Outdoor', '', 'KO'],
+    ['Nos hicieron una asesoría y propuesta a medida, y la instalación fue rápida. Hoy nos sentimos más seguros con una barrera de prevención robusta e integral.', 'Marlon Jiménez', 'Gerente de Planta', 'Frutasol', 'assets/testimonios/frutasol.png', 'F'],
+    ['Tras múltiples robos contactamos a Alpha 4. Nos brindaron asesoría completa y nos deja más tranquilos saber que nuestras instalaciones están bien protegidas.', 'Sebastián Castro', 'Administrador General', 'Agrícola Matriz', '', 'AM'],
+    ['Alpha 4 ha sido un gran aliado. Es de vital importancia trabajar y descansar tranquilos sabiendo que la seguridad está en buenas manos.', 'Catalina Mac Clure', 'Socia', 'Heladería San Francisco', '', 'SF'],
+    ['Nos dan la tranquilidad necesaria para resguardar nuestras instalaciones, con asistencia rápida y oportuna y un equipo profesional destacado.', 'Mario Silva Trejos', 'Socio', 'Constructora SHL', '', 'SHL'],
+    ['Una empresa seria y confiable, con excelentes profesionales conocedores del área de seguridad. 100% recomendada.', 'Jimena Labra', 'Administradora General', 'Colegio San Marcos', '', 'SM'],
+    ['Habían intentado robarnos 3 veces. Alpha 4 nos hizo una propuesta a medida y en las semanas siguientes repelieron 3 intentos de robo. Hoy están en todas nuestras instalaciones.', 'José Suter', 'Socio', 'Viento del Sur', '', 'VS'],
+    ['Su capacidad de respuesta en momentos complejos y su enfoque proactivo nos han permitido anticiparnos a situaciones imprevistas.', 'Claudio Soler', 'Socio', 'Holding Soler', '', 'HS'],
+    ['Destacamos su capacidad para integrar tecnología de última generación con una respuesta profesional y oportuna.', 'César Rodríguez', 'Gerente de Operaciones Industriales', 'Coexca S.A.', 'assets/testimonios/coexca.png', 'C'],
+    ['Su profesionalismo, compromiso y cercanía nos llevaron a confiarles la seguridad de nuestras oficinas corporativas y campos estratégicos.', 'Christian Abud', 'Director Ejecutivo', 'Abud & Cía.', '', 'A&C'],
+    ['Destacamos su compromiso en el cumplimiento de lo acordado y su permanente buena disposición para atender y resolver contingencias.', 'Benigno Riquelme', 'Subgerente Inmobiliario', 'Grupo Empresas Bravo', '', 'GB']
+  ];
+  tPv() { return (this.state.w || 1440) >= 900 ? 2 : 1; }
+  tStep(dir) {
+    const span = this.T_DATA.length - this.tPv() + 1;
+    const cur = Math.min(this.state.ti, span - 1);
+    this.tEl = 0;
+    this.setState({ ti: (cur + dir + span) % span });
+  }
+  testimonialVals() {
+    const n = this.T_DATA.length, pv = this.tPv(), span = n - pv + 1;
+    const ti = Math.min(this.state.ti, span - 1), gap = pv === 2 ? 20 : 12;
+    const playing = !!this.state.tPlay, running = playing && !this.state.tHov && !this.state.panel;
+    const pad = x => String(x).padStart(2, '0');
+    const cardW = 'calc((100% - ' + (gap * (pv - 1)) + 'px) / ' + pv + ')';
+    const anim = playing ? ((ti % 2 ? 'tpA' : 'tpB') + ' ' + this.T_DUR + 'ms linear forwards ' + (running ? 'running' : 'paused')) : 'none';
+    return {
+      testimonials: this.T_DATA.map(([quote, person, role, company, logo, initials], i) => {
+        const vis = i >= ti && i < ti + pv;
+        return { quote: quote.replace(/[.\s]+$/, ''), person, role, company, logo, initials, hasLogo: !!logo, noLogo: !logo, pos: (i + 1) + ' de ' + n, hidden: vis ? 'false' : 'true', op: vis ? 1 : 0.35, cardW };
+      }),
+      tDots: Array.from({ length: span }, (_, i) => ({
+        on: i === ti, cur: i === ti ? 'true' : 'false', bw: i === ti ? '44px' : '22px', w: i === ti ? '34px' : '8px',
+        bg: i === ti ? 'rgba(47,111,228,.18)' : '#D3DAE4', anim, label: 'Ir al testimonio ' + (i + 1),
+        go: () => { this.tEl = 0; if (i !== this.state.ti) this.setState({ ti: i }); }
+      })),
+      tGap: gap,
+      tCardW: 'calc((100% - ' + (gap * (pv - 1)) + 'px) / ' + pv + ')',
+      tShift: 'calc(' + (-ti) + ' * (100% + ' + gap + 'px) / ' + pv + ')',
+      tTrans: this.reduce ? 'none' : 'transform .7s cubic-bezier(.32,.72,0,1)',
+      tAnim: playing ? ((ti % 2 ? 'tpA' : 'tpB') + ' ' + this.T_DUR + 'ms linear forwards ' + (running ? 'running' : 'paused')) : 'none',
+      tCount: pv === 2 ? pad(ti + 1) + '–' + pad(ti + 2) + ' / ' + n : pad(ti + 1) + ' / ' + n,
+      tPlaying: playing, tStopped: !playing, tPlayLabel: playing ? 'Pausar carrusel' : 'Reproducir carrusel',
+      tLive: playing ? 'off' : 'polite',
+      tTogglePlay: () => { this.tEl = 0; this.setState(s => ({ tPlay: !s.tPlay })); },
+      tPrev: () => this.tStep(-1), tNext: () => this.tStep(1),
+      tEnter: e => { if (e && e.type === 'mouseenter' && this.noHover) return; if (!this.state.tHov) this.setState({ tHov: true }); },
+      tLeave: () => { if (this.state.tHov) this.setState({ tHov: false }); },
+      tTouchStart: e => { const t = e.touches && e.touches[0]; this.tX = t ? t.clientX : null; },
+      tTouchEnd: e => { const t = e.changedTouches && e.changedTouches[0]; if (this.tX == null || !t) return; const dx = t.clientX - this.tX; this.tX = null; if (Math.abs(dx) > 40) this.tStep(dx < 0 ? 1 : -1); }
+    };
+  }
+
+  heroVals(W) {
+    const v = this.props.heroVariant ?? 'Equipo', isNew = v !== 'Original', wide = W >= 960;
+    return {
+      heroNew: isNew, heroOld: !isNew, heroWide: wide, heroNarrow: !wide,
+      heroMinH: wide ? 'clamp(580px,44vw,720px)' : '0px',
+      heroTextPad: wide ? '112px 0 32px' : '108px 0 24px',
+      mqMargin: wide ? '0 0 clamp(24px,2.4vw,36px)' : '-44px 0 28px',
+      teamSvcs: [
+        ['guard', 'Guardias de seguridad'], ['camera', 'Televigilancia con IA'], ['clean', 'Aseo corporativo'],
+        ['factory', 'Aseo industrial especializado'], ['sprout', 'Protección de campos'], ['sensor', 'Seguridad electrónica'],
+        ['access', 'Control de acceso'], ['flame', 'Alarmas de incendio'], ['bolt', 'Proyectos eléctricos'],
+        ['network', 'Redes y telecomunicaciones'], ['chart', 'A4 Analytics'], ['tractor', 'Movimiento de tierra y tala controlada']
+      ].map(([icon, title]) => ({ icon, title }))
+    };
+  }
 
   chipVals() {
     const sel = this.state.svc || '', flash = !!this.state.flash, open = !!this.state.dd;
@@ -463,8 +637,8 @@ class Component extends DCLogic {
     ].map(([icon, name, role]) => ({ icon, name, role }));
     const pillars = [
       ['eye', 'Supervisión permanente', 'Control continuo de servicios, instalaciones y variables críticas.', 'assets/central-equipo.jpg', '55% 45%'],
-      ['clipboard', 'Protocolos claros', 'Procedimientos, estándares y controles para una operación segura y consistente.', 'assets/control-acceso.png', '50% 50%'],
-      ['radio', 'Respuesta coordinada', 'Capacidad de reacción ágil entre operaciones, terreno y central de monitoreo.', 'assets/cam-ronda.png', '50% 40%'],
+      ['clipboard', 'Protocolos claros', 'Procedimientos, estándares y controles para una operación segura y consistente.', 'assets/control-acceso.jpg', '50% 50%'],
+      ['radio', 'Respuesta coordinada', 'Capacidad de reacción ágil entre operaciones, terreno y central de monitoreo.', 'assets/cam-ronda.jpg', '50% 40%'],
       ['pin', 'Cobertura operativa', 'Presencia y soporte en múltiples instalaciones, con continuidad y respaldo.', 'assets/cam-dron.jpg', '50% 50%']
     ].map(([icon, title, desc, img, pos], i) => ({ icon, title, desc, img, pos, delay: i * 90 }));
     return {
@@ -488,6 +662,8 @@ class Component extends DCLogic {
       submitPanel: e => { e.preventDefault(); this.setState({ sentPanel: true }); },
       showWa: !panel && !menu,
       ...this.chipVals(),
+      ...this.heroVals(W),
+      ...this.testimonialVals(),
       ovOpacity: panel ? 1 : 0, ovPE: panel ? 'auto' : 'none', panelHidden: panel ? 'false' : 'true', pVis: panel ? 'visible' : 'hidden',
       pTop: isMobile ? 'auto' : '10px', pRight: isMobile ? '0' : '10px', pBottom: isMobile ? '0' : '10px', pLeft: isMobile ? '0' : 'auto',
       pWidth: isMobile ? 'auto' : 'min(460px, calc(100% - 20px))', pMaxH: isMobile ? '92svh' : 'none', pRadius: isMobile ? '24px 24px 0 0' : '24px',

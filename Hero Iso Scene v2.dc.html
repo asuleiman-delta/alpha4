@@ -99,14 +99,14 @@ class Component extends DCLogic {
   ];
   GUARDS = [
     { name: 'Garita 1', sub: 'Valentina S. · Turno día 08–20 h', at: [444.4, 460], src: 'assets/guardia.jpg', pos: '50% 30%' },
-    { name: 'Garita 2', sub: 'Rodrigo P. · Control de acceso', at: [4.2, 512.7], src: 'assets/guardia-hombre.png', pos: '50% 22%' },
+    { name: 'Garita 2', sub: 'Rodrigo P. · Control de acceso', at: [4.2, 512.7], src: 'assets/guardia-hombre.jpg', pos: '50% 22%' },
   ];
   HS = [
     { title: 'Aseo industrial especializado', sub: 'Galpones y bodegas', at: [-505, 292], icon: 'clean', img: 'assets/aseo-industrial.jpg', pos: '50% 28%' },
-    { title: 'Controles de acceso y automatización', sub: 'Portería · barreras y lectura de patentes', at: [-150, 505], icon: 'access', img: 'assets/control-acceso.png', pos: '30% 50%' },
+    { title: 'Controles de acceso y automatización', sub: 'Portería · barreras y lectura de patentes', at: [-150, 505], icon: 'access', img: 'assets/control-acceso.jpg', pos: '30% 50%' },
     { title: 'Analítica con IA', sub: 'Detección de personas y vehículos', at: [250, 604], side: 'right', icon: 'camera', img: 'assets/cam-ia.jpg', pos: '50% 50%', ar: '3/2' },
-    { title: 'Alarmas de incendio', sub: 'Detección temprana y aviso de emergencia', at: [492, 318], icon: 'flame', img: 'assets/alarma-incendio.png', pos: '45% 45%' },
-    { title: 'Central de monitoreo 24/7', sub: 'Operadores verifican cada alerta', at: [320, 259], icon: 'shield', img: 'assets/central-monitoreo.png', pos: '50% 50%' },
+    { title: 'Alarmas de incendio', sub: 'Detección temprana y aviso de emergencia', at: [492, 318], icon: 'flame', img: 'assets/alarma-incendio.jpg', pos: '45% 45%' },
+    { title: 'Central de monitoreo 24/7', sub: 'Operadores verifican cada alerta', at: [320, 259], icon: 'shield', img: 'assets/central-monitoreo.jpg', pos: '50% 50%' },
   ];
   setHs(i, on, toggle) {
     this.touch(on || (toggle && this.state.hs !== i));
@@ -231,7 +231,7 @@ class Component extends DCLogic {
     };
     this.raf = requestAnimationFrame(tick);
     this.paintHL();
-    this.preloaded = ['assets/cam1.jpg', 'assets/cam2.jpg', 'assets/cam3.jpg', 'assets/cam-dron.jpg', 'assets/guardia.jpg', 'assets/guardia-hombre.png', 'assets/central-monitoreo.png', 'assets/cam-ia.jpg', 'assets/aseo-industrial.jpg', 'assets/aseo-wide.jpg', 'assets/hero-industrial.jpg'].map(src => { const im = new Image(); im.decoding = 'async'; im.src = src; if (im.decode) im.decode().catch(() => {}); return im; });
+    this.preloaded = ['assets/cam1.jpg', 'assets/cam2.jpg', 'assets/cam3.jpg', 'assets/cam-dron.jpg', 'assets/guardia.jpg', 'assets/guardia-hombre.jpg', 'assets/central-monitoreo.jpg', 'assets/cam-ia.jpg', 'assets/aseo-industrial.jpg', 'assets/aseo-wide.jpg', 'assets/hero-industrial.jpg'].map(src => { const im = new Image(); im.decoding = 'async'; im.src = src; if (im.decode) im.decode().catch(() => {}); return im; });
     this.lastLeave = performance.now() - 1800;
     this.autoInt = setInterval(() => this.autoStep(), 3600);
   }
@@ -283,7 +283,7 @@ class Component extends DCLogic {
       }),
       staff: [
         { short: '1', name: 'Valentina S.', src: 'assets/guardia.jpg', pos: '50% 25%', hi: 4, enter: () => this.setGuard(0, true), leave: () => this.setGuard(0, false) },
-        { short: '2', name: 'Rodrigo P.', src: 'assets/guardia-hombre.png', pos: '50% 20%', hi: 5, enter: () => this.setGuard(1, true), leave: () => this.setGuard(1, false) },
+        { short: '2', name: 'Rodrigo P.', src: 'assets/guardia-hombre.jpg', pos: '50% 20%', hi: 5, enter: () => this.setGuard(1, true), leave: () => this.setGuard(1, false) },
         { short: 'Aseo', name: 'Aseo industrial', src: 'assets/aseo-industrial.jpg', pos: '50% 30%', hi: 6, enter: () => this.setTruck(true), leave: () => this.setTruck(false) },
       ].map(p => { const on = this.state.hi === p.hi; return { ...p, ring: on ? 'rgba(61,220,151,.9)' : 'rgba(143,184,255,.25)', lift: on ? '-4px' : '0px', filter: on ? 'none' : 'grayscale(1) brightness(.7)' }; }),
       cardOn: !!this.props.hoverCard && this.state.ci >= 0 && this.props.camCards !== false && !this.props.onModal,

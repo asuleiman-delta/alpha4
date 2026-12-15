@@ -1,0 +1,40 @@
+ALPHA4 - SITIO PARA PRODUCCION
+Generado el 15-12-2026 desde el proyecto "Alpha4 Home design"
+
+PAGINAS
+index.html        Home (Alpha4 Home v4)
+servicios.html    Servicios (banner con mosaico de servicios)
+nosotros.html     Nosotros (banner del equipo + testimonios)
+
+Los links entre paginas ya apuntan a index.html, servicios.html y nosotros.html.
+
+ARCHIVOS DE SOPORTE (no borrar)
+support.js                        motor que dibuja las paginas
+image-slot.js                     usado por la Home
+Hero Iso Scene v2.dc.html         escena isometrica del hero de la Home
+_ds/                              estilos base
+assets/                           fotos y logos
+icons/                            iconos SVG
+
+DEPENDENCIAS EXTERNAS
+support.js carga React 18.3.1 y Babel 7.29.0 desde unpkg.com, y las fuentes
+Rubik e Inter desde Google Fonts. El servidor necesita salida a internet
+para esos dominios (o se pueden alojar localmente).
+
+PENDIENTE - 2 FOTOS QUE FALTAN
+Estas dos fotos son demasiado pesadas para incluirlas desde aqui. Hay que
+bajarlas del proyecto (All project files) y copiarlas en assets/ con el
+mismo nombre:
+  assets/central-equipo.jpg     (10 MB)  card Televigilancia en Servicios y
+                                         card "Supervision permanente" en Nosotros
+  assets/seg-electronica.png    (5,3 MB) card Seguridad electronica en Servicios
+Recomendado: comprimirlas a JPG de ~1800 px de ancho antes de subirlas.
+Si se cambia la extension, actualizar la ruta en servicios.html / nosotros.html.
+
+OPTIMIZACION
+Las fotos PNG pesadas se pasaron a JPG (max 1800 px, calidad 80).
+El paquete bajo de ~49 MB a ~12 MB.
+
+FORMULARIOS
+Los formularios de cotizacion solo muestran "Solicitud enviada": no envian
+datos a ningun lado. Hay que conectarlos al backend o servicio de correo.

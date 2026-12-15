@@ -197,7 +197,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
           </div>
           <div data-lift="1" style="position:relative;width:min(380px,86%);height:calc(100% + 24px);align-self:flex-end;border-radius:20px 20px 0 0;overflow:hidden;background:#020711;box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 -10px 40px rgba(0,0,0,.35)">
             <div style="position:absolute;inset:0;container-type:size"><div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100cqw,178.7cqh);aspect-ratio:1344/752">
-              <img data-zoom="1" src="assets/cam-ronda.png" alt="Vista de cámara de acceso" style="position:absolute;inset:0;width:100%;height:100%;display:block">
+              <img data-zoom="1" src="assets/cam-ronda.jpg" alt="Vista de cámara de acceso" style="position:absolute;inset:0;width:100%;height:100%;display:block">
               <span style="position:absolute;left:28.6%;top:50.5%;width:10.4%;height:29.5%;box-shadow:inset 0 0 0 1.5px #FFC44D;border-radius:3px"><span style="position:absolute;left:-1.5px;bottom:100%;margin-bottom:4px;padding:2px 6px;border-radius:3px;background:#FFC44D;color:#1A1200;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:10px;font-weight:500;white-space:nowrap">Persona · 94%</span></span>
             </div></div>
             <span style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px),linear-gradient(180deg,rgba(2,7,17,.6),rgba(2,7,17,0) 30%,rgba(2,7,17,0) 70%,rgba(2,7,17,.6))"></span>
@@ -394,7 +394,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
           <a href="nosotros.html" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:-6px;padding:10px 0;font-size:16px;font-weight:600;color:#fff;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px;color:#fff">Conoce al equipo<img src="icons/chev-w.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <figure data-reveal="1" data-delay="120" style="position:relative;margin:0;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:#14264A;box-shadow:0 24px 60px rgba(3,10,24,.35),inset 0 0 0 1px rgba(255,255,255,.12)">
-          <img src="assets/central-monitoreo.png" alt="Central de monitoreo Alpha4 con operadores frente a las pantallas" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%">
+          <img src="assets/central-monitoreo.jpg" alt="Central de monitoreo Alpha4 con operadores frente a las pantallas" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%">
           <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,24,.35) 0%,rgba(3,10,24,0) 28%,rgba(3,10,24,0) 55%,rgba(3,10,24,.82) 100%)"></span>
           <span style="position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(3,10,24,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:#fff"><span style="width:7px;height:7px;border-radius:50%;background:#FF4D4D;box-shadow:0 0 8px #FF4D4D"></span>Central de monitoreo · 24/7</span>
           <figcaption style="position:absolute;left:clamp(14px,2vw,22px);right:clamp(14px,2vw,22px);bottom:clamp(14px,2vw,20px);font-size:clamp(14px,1.2vw,16px);font-weight:500;line-height:1.35;letter-spacing:-0.2px;color:#fff;text-wrap:pretty">Pioneros en televigilancia en la Región del Maule. Hoy protegemos operaciones en todo Chile.</figcaption>
@@ -756,29 +756,35 @@ class Component extends DCLogic {
     { const t0 = performance.now(); const done = () => { const wait = Math.max(0, 1500 - (performance.now() - t0)); setTimeout(() => { this.setState({ ld: 1 }); setTimeout(() => this.setState({ ld: 2 }), 650); }, wait); };
       if (document.readyState === 'complete') done(); else window.addEventListener('load', done, { once: true }); setTimeout(() => { if (!this.state.ld) done(); }, 4000); }
     if (!this.reduce && window.matchMedia('(pointer: fine)').matches) {
-      this.sTarget = window.scrollY; this.sCur = window.scrollY; this.sRun = false;
-      const loop = () => {
-        this.sCur += (this.sTarget - this.sCur) * 0.1;
-        if (Math.abs(this.sTarget - this.sCur) < 0.5) { this.sCur = this.sTarget; this.sRun = false; }
+      const root = document.documentElement;
+      this.sTarget = window.scrollY; this.sCur = window.scrollY; this.sRun = false; this.sLast = 0;
+      this.sStop = () => { this.sRun = false; cancelAnimationFrame(this.sRaf); root.style.scrollBehavior = ''; };
+      const loop = t => {
+        const dt = this.sLast ? Math.min(50, t - this.sLast) : 16.7; this.sLast = t;
+        const k = 1 - Math.pow(1 - 0.16, dt / 16.7);
+        this.sCur += (this.sTarget - this.sCur) * k;
+        if (Math.abs(this.sTarget - this.sCur) < 0.5) this.sCur = this.sTarget;
         window.scrollTo(0, this.sCur);
-        if (this.sRun) this.sRaf = requestAnimationFrame(loop);
+        if (this.sCur === this.sTarget) { this.sStop(); return; }
+        this.sRaf = requestAnimationFrame(loop);
       };
       this.onWheel = e => {
-        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-        if (e.ctrlKey || this.state.panel || this.state.menu) return;
-        for (let n = e.target; n && n !== document.body; n = n.parentElement) {
-          const cs = getComputedStyle(n);
-          if (/(auto|scroll)/.test(cs.overflowY) && n.scrollHeight > n.clientHeight) return;
+        if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || this.state.panel || this.state.menu) return;
+        for (let n = e.target; n && n !== document.body && n.nodeType === 1; n = n.parentElement) {
+          if (n.scrollHeight > n.clientHeight + 1 && /(auto|scroll)/.test(getComputedStyle(n).overflowY)) return;
         }
         e.preventDefault();
-        if (!this.sRun) { this.sCur = window.scrollY; this.sTarget = window.scrollY; }
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        this.sTarget = Math.max(0, Math.min(max, this.sTarget + e.deltaY * (e.deltaMode === 1 ? 40 : 1)));
-        if (!this.sRun) { this.sRun = true; this.sRaf = requestAnimationFrame(loop); }
+        if (!this.sRun) { this.sCur = this.sTarget = window.scrollY; }
+        const max = root.scrollHeight - window.innerHeight;
+        const d = e.deltaY * (e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? window.innerHeight : 1);
+        this.sTarget = Math.max(0, Math.min(max, this.sTarget + d));
+        if (!this.sRun) { this.sRun = true; this.sLast = 0; root.style.scrollBehavior = 'auto'; this.sRaf = requestAnimationFrame(loop); }
       };
-      this.onSync = () => { if (!this.sRun) { this.sTarget = window.scrollY; this.sCur = window.scrollY; } };
+      this.onSync = () => { if (!this.sRun) { this.sTarget = this.sCur = window.scrollY; } };
+      this.onScrollKey = e => { if (this.sRun && /^(Arrow|Page|Home|End| )/.test(e.key)) this.sStop(); };
       window.addEventListener('wheel', this.onWheel, { passive: false });
       window.addEventListener('scroll', this.onSync, { passive: true });
+      window.addEventListener('keydown', this.onScrollKey);
     }
     this.heroInt = setInterval(() => { if (!this.heroUser && (this.state.w || 1440) < 1100) this.setState(s => ({ heroI: ((s.heroI || 0) + 1) % this.heroItems().length })); }, 3800);
     setTimeout(this.svUpdate, 300);
@@ -809,7 +815,7 @@ class Component extends DCLogic {
   componentDidUpdate() { this.scan(); document.body.style.overflow = (this.state.panel || this.state.menu) ? 'hidden' : ''; }
   componentWillUnmount() {
     window.removeEventListener('resize', this.onResize);
-    window.removeEventListener('scroll', this.onScroll); window.removeEventListener('resize', this.svUpdate); clearInterval(this.heroInt); cancelAnimationFrame(this.sRaf); if (this.onWheel) { window.removeEventListener('wheel', this.onWheel); window.removeEventListener('scroll', this.onSync); } window.removeEventListener('resize', this.hpinRaf);
+    window.removeEventListener('scroll', this.onScroll); window.removeEventListener('resize', this.svUpdate); clearInterval(this.heroInt); cancelAnimationFrame(this.sRaf); if (this.onWheel) { this.sStop(); window.removeEventListener('wheel', this.onWheel); window.removeEventListener('scroll', this.onSync); window.removeEventListener('keydown', this.onScrollKey); } window.removeEventListener('resize', this.hpinRaf);
     window.removeEventListener('keydown', this.onKey);
     clearInterval(this.poll); cancelAnimationFrame(this.raf);
   }
@@ -852,7 +858,7 @@ class Component extends DCLogic {
     requestAnimationFrame(step);
   }
   go = id => e => {
-    e && e.preventDefault(); this.setState({ menu: false });
+    e && e.preventDefault(); this.sStop && this.sStop(); this.setState({ menu: false });
     const el = document.getElementById(id); if (!el) return;
     window.scrollTo({ top: id === 'top' ? 0 : el.getBoundingClientRect().top + window.scrollY - 72, behavior: this.reduce ? 'auto' : 'smooth' });
   };
@@ -868,7 +874,7 @@ class Component extends DCLogic {
       { name: 'Cam 03', sub: 'Perímetro oriente', badge: 'Persona 94%', src: 'assets/cam2.jpg', pos: '0% 50%', anim: 'camPan 9s ease-in-out infinite', cam: 2, live: 'En vivo', dot: R, badgeColor: '#FFC44D', filter: mono },
       { name: 'Dron A1', sub: 'Patrulla aérea', badge: 'Despejado', src: 'assets/cam-dron.jpg', pos: '0% 50%', anim: 'camPan 14s ease-in-out infinite', cam: 3, live: 'En vuelo', dot: R, badgeColor: '#62D6F5', filter: mono },
       { name: 'Garita 1', sub: 'Valentina S. · Turno día', badge: 'Activo', src: 'assets/guardia.jpg', pos: '50% 28%', anim: 'none', cam: -1, live: 'En turno', dot: G, badgeColor: G, filter: 'none' },
-      { name: 'Garita 2', sub: 'Rodrigo P. · Control de acceso', badge: 'Activo', src: 'assets/guardia-hombre.png', pos: '50% 20%', anim: 'none', cam: -1, live: 'En turno', dot: G, badgeColor: G, filter: 'none' }
+      { name: 'Garita 2', sub: 'Rodrigo P. · Control de acceso', badge: 'Activo', src: 'assets/guardia-hombre.jpg', pos: '50% 20%', anim: 'none', cam: -1, live: 'En turno', dot: G, badgeColor: G, filter: 'none' }
     ];
   }
   chipVals() {
@@ -937,22 +943,22 @@ class Component extends DCLogic {
     ], '8px');
     const guardRows = R([
       ['Valentina S.', 'Garita 1 · Turno día', 'assets/guardia.jpg', '50% 25%', 'Activo', G],
-      ['Rodrigo P.', 'Ronda perimetral', 'assets/guardia-hombre.png', '50% 18%', 'En ronda', B]
+      ['Rodrigo P.', 'Ronda perimetral', 'assets/guardia-hombre.jpg', '50% 18%', 'En ronda', B]
     ], '50%');
     const aseoRows = R([
-      ['Equipo de aseo', 'Aseo corporativo · Oficinas', 'assets/aseo-corporativo.png', '50% 22%', 'Activa', G]
+      ['Equipo de aseo', 'Aseo corporativo · Oficinas', 'assets/aseo-corporativo.jpg', '50% 22%', 'Activa', G]
     ], '50%');
     const industRows = R([
       ['Cuadrilla industrial', 'Remoción de residuos · Planta', 'assets/aseo-industrial.jpg', '50% 40%', 'Activa', G]
     ], '50%');
     const camposRows = R([
-      ['Ronda móvil', 'Huertos y predios agrícolas', 'assets/proteccion-campos.webp', '30% 55%', 'En ronda', G]
+      ['Ronda móvil', 'Huertos y predios agrícolas', 'assets/proteccion-campos.jpg', '30% 55%', 'En ronda', G]
     ], '50%');
     const sectors = [
-      ['sprout', 'Agroindustria y packing', 'assets/proteccion-campos.webp', '30% 55%'], ['snow', 'Frigoríficos', 'assets/sector-frigorifico.png', '50% 55%'],
-      ['warehouse', 'Centros logísticos y bodegas', 'assets/sectores/centrologistico.png', '50% 55%'], ['factory', 'Plantas productivas', 'assets/sectores/planta.png', '50% 40%'],
-      ['pick', 'Minería', 'assets/sectores/mineria.png', '50% 50%'], ['hardhat', 'Construcción', 'assets/sectores/construccion.png', '50% 45%'], ['truck', 'Transporte', 'assets/sectores/transporte.png', '50% 60%'], ['ship', 'Aeropuertos y puertos', 'assets/sectores/aeropuerto.png', '50% 50%'],
-      ['school', 'Establecimientos educacionales', 'assets/sectores/educacion.png', '50% 55%'], ['store', 'Comercio y oficinas', 'assets/cam2.jpg', '45% 50%']
+      ['sprout', 'Agroindustria y packing', 'assets/proteccion-campos.jpg', '30% 55%'], ['snow', 'Frigoríficos', 'assets/sector-frigorifico.jpg', '50% 55%'],
+      ['warehouse', 'Centros logísticos y bodegas', 'assets/sectores/centrologistico.jpg', '50% 55%'], ['factory', 'Plantas productivas', 'assets/sectores/planta.jpg', '50% 40%'],
+      ['pick', 'Minería', 'assets/sectores/mineria.jpg', '50% 50%'], ['hardhat', 'Construcción', 'assets/sectores/construccion.jpg', '50% 45%'], ['truck', 'Transporte', 'assets/sectores/transporte.jpg', '50% 60%'], ['ship', 'Aeropuertos y puertos', 'assets/sectores/aeropuerto.jpg', '50% 50%'],
+      ['school', 'Establecimientos educacionales', 'assets/sectores/educacion.jpg', '50% 55%'], ['store', 'Comercio y oficinas', 'assets/cam2.jpg', '45% 50%']
     ].map(([icon, label, img, pos], i) => ({ icon, label, img: img || '', pos: pos || '50% 50%', hasImg: !!img, noImg: !img, delay: (-i * 1.7).toFixed(1) + 's' }));
     const clients = [
       ['02_Vina_Santa_Rita', 'Viña Santa Rita'], ['05_Wapri', 'Wapri'], ['14_Frutasol', 'Frutasol'], ['04_Agrizano', 'Agrizano'], ['03_Agromillora', 'Agromillora'],
