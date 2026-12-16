@@ -78,7 +78,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <a href="nosotros.html" style="display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:20px;background:#F3F5F8;color:#0A1730" style-hover="background:#E8ECF1;color:#0A1730"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:rgba(10,23,48,.45)">02</span><span style="flex:1;font-size:22px;font-weight:500;letter-spacing:-0.03em">Nosotros</span><img src="icons/chev-n.svg" alt="" style="width:18px;height:18px"></a>
     </nav>
     <div style="display:flex;flex-direction:column;gap:12px">
-      <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:rgba(10,23,48,.5)">Lo que hacemos</span>
+      <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:rgba(10,23,48,.5)">Lo que hacemos</span>
       <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
         <sc-for list="{{ menuServices }}" as="m" hint-placeholder-count="4">
           <a href="#servicios" onClick="{{ goServicios }}" style="display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:20px;box-shadow:inset 0 0 0 1px #E8ECF1;color:#0A1730" style-hover="background:#F3F5F8;color:#0A1730"><span style="width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(180deg,#0B1F45,#040C1E);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22)"><img src="icons/{{ m.icon }}-l.svg" alt="" style="width:18px;height:18px"></span><span style="font-size:14px;font-weight:500;line-height:1.25;letter-spacing:-0.2px">{{ m.title }}</span></a>
@@ -105,9 +105,9 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   
   <div style="position:relative;width:100%;max-width:1400px;margin:0 auto;padding:{{ heroPadT }} clamp(20px,4vw,60px) {{ heroPadB }};pointer-events:none">
     <div style="max-width:480px;display:flex;flex-direction:column;gap:clamp(16px,1.6vw,22px);pointer-events:auto">
-      <div data-hero="1" style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#8FB8FF">Seguridad e industria conectadas</div>
-      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,3.5vw,52px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">Seguridad para que tu operación <strong style="font-weight:600;letter-spacing:-0.04em">siga en marcha</strong></h1>
-      <p data-hero="1" style="margin:0;max-width:420px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(255,255,255,.72);text-wrap:pretty">Integramos televigilancia con IA, guardias y seguridad electrónica para empresas en Chile.</p>
+      <div data-hero="1" style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#8FB8FF">Seguridad e industria conectadas</div>
+      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,3.5vw,52px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">Seguridad para que tu operación <strong style="font-weight:600;letter-spacing:-0.04em">siga en marcha</strong></h1>
+      <p data-hero="1" style="margin:0;max-width:420px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(255,255,255,.72);text-wrap:pretty">Integramos televigilancia con IA, guardias y seguridad electrónica para empresas en Chile.</p>
       <div data-hero="1" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
         <button onClick="{{ openPanel }}" style="height:54px;padding:0 8px 0 24px;border:0;border-radius:12px;corner-shape:superellipse(1.5);cursor:pointer;display:inline-flex;align-items:center;gap:18px;background:#2F6FE4;color:#fff;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:-0.2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 8px 28px rgba(47,111,228,.35);transition:background-color .15s cubic-bezier(.44,0,.56,1),transform .15s" style-hover="background-color:#2558BE" style-active="transform:scale(.96)">Cotizar proyecto<span style="width:38px;height:38px;border-radius:12px;background:#fff;display:grid;place-items:center"><img src="icons/arrow-n.svg" alt="" style="width:17px;height:17px"></span></button>
         <a href="#servicios" onClick="{{ goServicios }}" style="height:54px;padding:0 24px;border-radius:12px;corner-shape:superellipse(1.5);display:inline-flex;align-items:center;color:#fff;font-size:16px;font-weight:500;letter-spacing:-0.2px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);transition:box-shadow .15s cubic-bezier(.44,0,.56,1),transform .15s" style-hover="box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.75);color:#fff" style-active="transform:scale(.96)">Ver servicios</a>
@@ -119,7 +119,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div style="position:absolute;left:0;right:0;bottom:clamp(24px,4vh,48px);z-index:2;pointer-events:none"><div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px);display:flex;flex-wrap:wrap;align-items:center;gap:12px;pointer-events:auto">
         <div data-hero="1" data-hero-delay="750" style="display:flex;align-items:center;gap:12px;height:64px;padding:0 20px 0 16px;border-radius:20px;background:rgba(255,255,255,.04);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:inset 0 1px 0 rgba(255,255,255,.17),inset 0 -1px 0 rgba(255,255,255,.17),inset 1px 0 0 rgba(255,255,255,.17),inset -1px 0 0 rgba(255,255,255,.17);font-size:14px;line-height:1.3;letter-spacing:-0.2px">
           <img src="assets/carabineros.png" alt="Logo Carabineros de Chile" style="height:46px;width:auto;flex:none;display:block">
-          <span style="max-width:200px">Empresa autorizada por <strong style="font-weight:600">OS10 de Carabineros</strong></span>
+          <span style="max-width:200px">Empresa autorizada por <strong style="font-weight:600">OS10 de Carabineros</strong></span>
         </div>
         <div data-hero="1" data-hero-delay="1500" style="display:flex;align-items:center;height:64px;padding:0 4px"><img src="assets/10-anos-white.png" alt="10 años, líderes en calidad y servicio" style="height:64px;width:auto;display:block"></div>
       </div></div>
@@ -152,7 +152,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <div style="display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:10px;width:100%;max-width:1400px;margin:0 auto;padding:8px clamp(16px,4vw,60px) clamp(40px,8vw,64px)">
         <div style="display:flex;align-items:center;gap:10px;min-width:0;flex:0 1 auto;height:60px;padding:0 14px 0 10px;border-radius:20px;background:rgba(255,255,255,.04);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:inset 0 1px 0 rgba(255,255,255,.17),inset 0 -1px 0 rgba(255,255,255,.17),inset 1px 0 0 rgba(255,255,255,.17),inset -1px 0 0 rgba(255,255,255,.17);font-size:clamp(12px,3.4vw,14px);line-height:1.25;letter-spacing:-0.2px">
           <img src="assets/carabineros.png" alt="Logo Carabineros de Chile" style="height:40px;width:auto;flex:none;display:block">
-          <span style="max-width:200px;min-width:0">Empresa autorizada por <strong style="font-weight:600">OS10 de Carabineros</strong></span>
+          <span style="max-width:200px;min-width:0">Empresa autorizada por <strong style="font-weight:600">OS10 de Carabineros</strong></span>
         </div>
         <div style="display:flex;align-items:center;flex:none;height:60px;padding:0 2px"><img src="assets/10-anos-white.png" alt="10 años, líderes en calidad y servicio" style="height:56px;width:auto;display:block"></div>
       </div>
@@ -175,8 +175,8 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
 <section id="servicios" data-screen-label="03 Servicios" style="padding:clamp(88px,10vw,140px) 0 clamp(80px,9vw,128px)">
   <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px)">
     <div data-reveal="1" style="display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:clamp(28px,3.4vw,52px)">
-      <h2 style="margin:0;max-width:900px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Servicios de seguridad y&nbsp;soluciones industriales</h2>
-      <p style="margin:0;max-width:560px;font-size:clamp(16px,1.3vw,18px);line-height:1.35;letter-spacing:-0.4px;color:rgba(10,23,48,.62)">Elige un servicio o combínalos según lo que necesita tu operación.</p>
+      <h2 style="margin:0;max-width:900px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Servicios de seguridad y&nbsp;soluciones industriales</h2>
+      <p style="margin:0;max-width:560px;font-size:clamp(16px,1.3vw,18px);line-height:1.35;letter-spacing:-0.4px;color:rgba(10,23,48,.62)">Elige un servicio o combínalos según lo que necesita tu operación.</p>
     </div>
   </div>
   <div style="position:relative">
@@ -185,8 +185,8 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div data-card="1" style="flex:0 0 auto;scroll-snap-align:start;width:min(82vw,560px);background:#F3F5F8;border-radius:32px;overflow:hidden;display:flex;flex-direction:column">
         <div style="flex:1;padding:clamp(22px,3.4vh,36px) clamp(24px,3.2vw,40px) 0;display:flex;flex-direction:column;gap:12px">
           <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55)">01</div>
-          <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Televigilancia con IA</h3>
-          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Cámaras con inteligencia artificial y una central que verifica cada alerta, las 24 horas.</p>
+          <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Televigilancia con IA</h3>
+          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Cámaras con inteligencia artificial y una central que verifica cada alerta, las 24 horas.</p>
           <a href="#cotizar" onClick="{{ openPanel }}" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:-4px 0 -10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px">Ver servicio<img src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <div style="position:relative;margin-top:clamp(40px,4.4vh,52px);height:clamp(170px,30vh,300px);display:flex;justify-content:center;align-items:flex-end;padding:0 clamp(20px,3.2vw,44px)">
@@ -216,8 +216,8 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div data-card="1" style="flex:0 0 auto;scroll-snap-align:start;width:min(82vw,560px);background:#F3F5F8;border-radius:32px;overflow:hidden;display:flex;flex-direction:column">
         <div style="flex:1;padding:clamp(22px,3.4vh,36px) clamp(24px,3.2vw,40px) 0;display:flex;flex-direction:column;gap:12px">
           <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55)">02</div>
-          <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Guardias de seguridad</h3>
-          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Guardias capacitados, con supervisión, rondas y botón de pánico.</p>
+          <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Guardias de seguridad</h3>
+          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Guardias capacitados, con supervisión, rondas y botón de pánico.</p>
           <a href="#cotizar" onClick="{{ openPanel }}" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:-4px 0 -10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px">Ver servicio<img src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <div style="position:relative;margin-top:clamp(40px,4.4vh,52px);height:clamp(170px,30vh,300px);display:flex;justify-content:center;align-items:flex-end;padding:0 clamp(20px,3.2vw,44px)">
@@ -245,7 +245,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <div style="flex:1;padding:clamp(22px,3.4vh,36px) clamp(24px,3.2vw,40px) 0;display:flex;flex-direction:column;gap:12px">
           <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55)">03</div>
           <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Aseo corporativo</h3>
-          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Limpieza de oficinas y espacios comunes, manual o con maquinaria.</p>
+          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Limpieza de oficinas y espacios comunes, manual o con maquinaria.</p>
           <a href="#cotizar" onClick="{{ openPanel }}" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:-4px 0 -10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px">Ver servicio<img src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <div style="position:relative;margin-top:clamp(40px,4.4vh,52px);height:clamp(170px,30vh,300px);display:flex;justify-content:center;align-items:flex-end;padding:0 clamp(20px,3.2vw,44px)">
@@ -273,7 +273,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <div style="flex:1;padding:clamp(22px,3.4vh,36px) clamp(24px,3.2vw,40px) 0;display:flex;flex-direction:column;gap:12px">
           <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55)">04</div>
           <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Aseo industrial especializado</h3>
-          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Limpieza especializada y remoción de residuos del proceso productivo, con personal calificado y experiencia en plantas industriales. Apoyo continuo a la operación diaria y durante paradas programadas.</p>
+          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Limpieza especializada y remoción de residuos del proceso productivo, con personal calificado y experiencia en plantas industriales. Apoyo continuo a la operación diaria y durante paradas programadas.</p>
           <a href="#cotizar" onClick="{{ openPanel }}" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:-4px 0 -10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px">Ver servicio<img src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <div style="position:relative;margin-top:clamp(40px,4.4vh,52px);height:clamp(170px,30vh,300px);display:flex;justify-content:center;align-items:flex-end;padding:0 clamp(20px,3.2vw,44px)">
@@ -300,8 +300,8 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div data-card="1" style="flex:0 0 auto;scroll-snap-align:start;width:min(82vw,560px);background:#F3F5F8;border-radius:32px;overflow:hidden;display:flex;flex-direction:column">
         <div style="flex:1;padding:clamp(22px,3.4vh,36px) clamp(24px,3.2vw,40px) 0;display:flex;flex-direction:column;gap:12px">
           <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55)">05</div>
-          <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Servicios especiales de protección de campos</h3>
-          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Rondas móviles y vigilancia de huertos, predios y bodegas rurales.</p>
+          <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Servicios especiales de protección de campos</h3>
+          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Rondas móviles y vigilancia de huertos, predios y bodegas rurales.</p>
           <a href="#cotizar" onClick="{{ openPanel }}" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:-4px 0 -10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px">Ver servicio<img src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <div style="position:relative;margin-top:clamp(40px,4.4vh,52px);height:clamp(170px,30vh,300px);display:flex;justify-content:center;align-items:flex-end;padding:0 clamp(20px,3.2vw,44px)">
@@ -329,7 +329,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <div style="flex:1;padding:clamp(22px,3.4vh,36px) clamp(24px,3.2vw,40px) 0;display:flex;flex-direction:column;gap:12px">
           <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55)">06</div>
           <h3 style="margin:0;font-weight:400;font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:-0.03em">Seguridad electrónica</h3>
-          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Alarmas de intrusión y sistemas antisabotaje para tu instalación.</p>
+          <p style="margin:0;max-width:440px;font-size:16px;line-height:1.38;letter-spacing:-0.3px;color:rgba(10,23,48,.62)">Alarmas de intrusión y sistemas antisabotaje para tu instalación.</p>
           <a href="#cotizar" onClick="{{ openPanel }}" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:-4px 0 -10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px">Ver servicio<img src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <div style="position:relative;margin-top:clamp(40px,4.4vh,52px);height:clamp(170px,30vh,300px);display:flex;justify-content:center;align-items:flex-end;padding:0 clamp(20px,3.2vw,44px)">
@@ -377,7 +377,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       </sc-for>
     </div>
     <div style="display:flex;justify-content:center;margin-top:clamp(32px,4vw,48px)">
-      <a href="servicios.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:13px">Ver todos los servicios<img loading="lazy" decoding="async" src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
+      <a href="servicios.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:600;letter-spacing:-0.2px;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:13px">Ver todos los servicios<img loading="lazy" decoding="async" src="icons/chev-a.svg" alt="" style="width:15px;height:15px"></a>
     </div>
   </div>
 </section>
@@ -389,15 +389,15 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,4vw,64px);align-items:center">
         <div data-reveal="1" style="display:flex;flex-direction:column;gap:18px;max-width:540px">
           <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#8FB8FF">Nosotros</span>
-          <h2 style="margin:0;font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.06;letter-spacing:-0.04em;text-wrap:balance">Tecnología que detecta. <strong style="font-weight:600">Personas que actúan</strong></h2>
-          <p style="margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(255,255,255,.78);text-wrap:pretty">Integramos seguridad, tecnología y servicios industriales para una operación más segura, eficiente y continua.</p>
-          <a href="nosotros.html" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:-6px;padding:10px 0;font-size:16px;font-weight:600;color:#fff;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px;color:#fff">Conoce al equipo<img src="icons/chev-w.svg" alt="" style="width:15px;height:15px"></a>
+          <h2 style="margin:0;font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.06;letter-spacing:-0.04em;text-wrap:balance">Tecnología que detecta. <strong style="font-weight:600">Personas que actúan</strong></h2>
+          <p style="margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(255,255,255,.78);text-wrap:pretty">Integramos seguridad, tecnología y servicios industriales para una operación más segura, eficiente y continua.</p>
+          <a href="nosotros.html" style="display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:-6px;padding:10px 0;font-size:16px;font-weight:600;color:#fff;transition:gap .2s cubic-bezier(.34,1.4,.64,1)" style-hover="gap:11px;color:#fff">Conoce al equipo<img src="icons/chev-w.svg" alt="" style="width:15px;height:15px"></a>
         </div>
         <figure data-reveal="1" data-delay="120" style="position:relative;margin:0;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:#14264A;box-shadow:0 24px 60px rgba(3,10,24,.35),inset 0 0 0 1px rgba(255,255,255,.12)">
           <img src="assets/central-monitoreo.jpg" alt="Central de monitoreo Alpha4 con operadores frente a las pantallas" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%">
           <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,24,.35) 0%,rgba(3,10,24,0) 28%,rgba(3,10,24,0) 55%,rgba(3,10,24,.82) 100%)"></span>
-          <span style="position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(3,10,24,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:#fff"><span style="width:7px;height:7px;border-radius:50%;background:#FF4D4D;box-shadow:0 0 8px #FF4D4D"></span>Central de monitoreo · 24/7</span>
-          <figcaption style="position:absolute;left:clamp(14px,2vw,22px);right:clamp(14px,2vw,22px);bottom:clamp(14px,2vw,20px);font-size:clamp(14px,1.2vw,16px);font-weight:500;line-height:1.35;letter-spacing:-0.2px;color:#fff;text-wrap:pretty">Pioneros en televigilancia en la Región del Maule. Hoy protegemos operaciones en todo Chile.</figcaption>
+          <span style="position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(3,10,24,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:#fff"><span style="width:7px;height:7px;border-radius:50%;background:#FF4D4D;box-shadow:0 0 8px #FF4D4D"></span>Central de monitoreo · 24/7</span>
+          <figcaption style="position:absolute;left:clamp(14px,2vw,22px);right:clamp(14px,2vw,22px);bottom:clamp(14px,2vw,20px);font-size:clamp(14px,1.2vw,16px);font-weight:500;line-height:1.35;letter-spacing:-0.2px;color:#fff;text-wrap:pretty">Pioneros en televigilancia en la Región del Maule. Hoy protegemos operaciones en todo Chile.</figcaption>
         </figure>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px">
@@ -417,7 +417,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px)">
     <div data-reveal="1" style="display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:clamp(36px,4.4vw,64px)">
       <h2 style="margin:0;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#0A1730">Sectores donde operamos</h2>
-      <p style="margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.35;letter-spacing:-0.4px;color:rgba(10,23,48,.62)">Protegemos operaciones que no pueden detenerse.</p>
+      <p style="margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.35;letter-spacing:-0.4px;color:rgba(10,23,48,.62)">Protegemos operaciones que no pueden detenerse.</p>
     </div>
     <div data-reveal="1" style="display:grid;grid-template-columns:{{ sectorCols }};gap:clamp(8px,1vw,12px)">
       <sc-for list="{{ sectors }}" as="s" hint-placeholder-count="10">
@@ -440,7 +440,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
 
 <section data-screen-label="06 Clientes" style="padding:clamp(48px,6vw,80px) 0 clamp(40px,4vw,56px);overflow:hidden">
   <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px)">
-    <h2 data-reveal="1" style="margin:0 0 clamp(36px,4.4vw,64px);text-align:center;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#0A1730">Empresas que confían en Alpha4</h2>
+    <h2 data-reveal="1" style="margin:0 0 clamp(36px,4.4vw,64px);text-align:center;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#0A1730">Empresas que confían en Alpha4</h2>
   </div>
   <div data-reveal="1" style="display:flex;flex-direction:column;gap:clamp(16px,1.8vw,24px)">
     <div onPointerDown="{{ c1Down }}" onPointerMove="{{ c1Move }}" onPointerUp="{{ c1Up }}" onPointerCancel="{{ c1Up }}" onMouseEnter="{{ c1Enter }}" onMouseLeave="{{ c1Leave }}" style="overflow:hidden;cursor:grab;touch-action:pan-y;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12.5%,#000 87.5%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12.5%,#000 87.5%,transparent 100%)">
@@ -462,12 +462,12 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       </div>
     </div>
   </div>
-  <p data-reveal="1" style="margin:clamp(28px,3vw,40px) auto 0;padding:0 20px;text-align:center;font-size:clamp(16px,1.3vw,18px);letter-spacing:-0.4px;color:rgba(10,23,48,.62)">Y cientos de clientes más en todo Chile.</p>
+  <p data-reveal="1" style="margin:clamp(28px,3vw,40px) auto 0;padding:0 20px;text-align:center;font-size:clamp(16px,1.3vw,18px);letter-spacing:-0.4px;color:rgba(10,23,48,.62)">Y cientos de clientes más en todo Chile.</p>
 </section>
 
 <section data-screen-label="07 Tecnología partners" style="border-top:1px solid #F1F4F8;border-bottom:1px solid #F1F4F8;padding:clamp(24px,2.6vw,36px) 0">
   <div data-reveal="1" style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 48px">
-    <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55);flex:none">Trabajamos con tecnología de</div>
+    <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:rgba(10,23,48,.55);flex:none">Trabajamos con tecnología de</div>
     <div onPointerDown="{{ bDown }}" onPointerMove="{{ bMove }}" onPointerUp="{{ bUp }}" onPointerCancel="{{ bUp }}" onMouseEnter="{{ bEnter }}" onMouseLeave="{{ bLeave }}" style="flex:1 1 520px;min-width:0;overflow:hidden;cursor:grab;touch-action:pan-y;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%)">
       <div ref="{{ bRef }}" style="display:flex;align-items:center;gap:clamp(40px,4.5vw,64px);width:max-content;padding-right:clamp(40px,4.5vw,64px);will-change:transform">
         <sc-for list="{{ techLogos }}" as="lg" hint-placeholder-count="8">
@@ -484,9 +484,9 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     <sc-if value="{{ isWide }}" hint-placeholder-val="{{ true }}"><img loading="lazy" decoding="async" aria-hidden="true" src="assets/a4-wings-white.png" alt="" style="position:absolute;left:25%;bottom:clamp(70px,9vw,130px);transform:translateX(-50%);height:clamp(40px,4.4vw,60px);width:auto;pointer-events:none;filter:drop-shadow(0 6px 24px rgba(98,214,245,.45))"></sc-if>
     <div aria-hidden="true" style="position:absolute;left:4%;right:4%;bottom:0;height:1px;background:linear-gradient(90deg,rgba(98,214,245,0),rgba(98,214,245,.9) 30%,#9FE8FF 50%,rgba(98,214,245,.9) 70%,rgba(98,214,245,0));box-shadow:0 0 12px 1px rgba(98,214,245,.55),0 0 40px 4px rgba(47,111,228,.35);pointer-events:none"></div>
     <div data-reveal="1" style="position:relative;display:flex;flex-direction:column;gap:18px;padding-top:clamp(0px,1vw,16px)">
-      <h2 style="margin:0;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#fff">Cotiza tu proyecto</h2>
-      <p style="margin:0;max-width:460px;font-size:clamp(16px,1.3vw,18px);line-height:1.35;letter-spacing:-0.4px;color:rgba(255,255,255,.72);text-wrap:pretty">Cuéntanos qué necesitas y diseñamos una solución a la medida de tu operación.</p>
-      <p style="margin:0;font-size:14px;letter-spacing:-0.2px;color:rgba(255,255,255,.55)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</p>
+      <h2 style="margin:0;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-0.035em;color:#fff">Cotiza tu proyecto</h2>
+      <p style="margin:0;max-width:460px;font-size:clamp(16px,1.3vw,18px);line-height:1.35;letter-spacing:-0.4px;color:rgba(255,255,255,.72);text-wrap:pretty">Cuéntanos qué necesitas y diseñamos una solución a la medida de tu operación.</p>
+      <p style="margin:0;font-size:14px;letter-spacing:-0.2px;color:rgba(255,255,255,.55)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</p>
       <div style="margin-top:clamp(12px,2vw,28px);padding-left:16px;border-left:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:0">
         <a href="https://wa.me/56939554606" style="display:inline-flex;align-items:center;gap:10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;color:#fff" style-hover="color:#8FB8FF"><img loading="lazy" decoding="async" src="icons/whatsapp-w.svg" alt="" style="width:19px;height:19px">WhatsApp +56 9 3955 4606</a>
         <a href="mailto:ventas@alpha4.cl" style="display:inline-flex;align-items:center;gap:10px;padding:10px 0;font-size:16px;font-weight:600;letter-spacing:-0.2px;color:#fff" style-hover="color:#8FB8FF"><img loading="lazy" decoding="async" src="icons/mail-w.svg" alt="" style="width:19px;height:19px">ventas@alpha4.cl</a>
@@ -505,7 +505,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
             <input type="hidden" name="pagina" value="home"><input type="hidden" name="origen" value="formulario-home">
             <sc-if value="{{ mDdOpen }}" hint-placeholder-val="{{ false }}"><div onClick="{{ mDdClose }}" style="position:fixed;inset:0;z-index:4"></div></sc-if>
         <div style="position:relative;z-index:5;display:flex;flex-direction:column;gap:8px">
-          <span id="svc-lbl-m" style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">01</span>Servicio de interés</span>
+          <span id="svc-lbl-m" style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">01</span>Servicio de interés</span>
           <input type="hidden" name="servicio" value="{{ mSelSvc }}">
           <button type="button" onClick="{{ mDdToggle }}" aria-haspopup="listbox" aria-expanded="{{ mDdExp }}" aria-labelledby="svc-lbl-m" style="position:relative;width:100%;height:48px;padding:0 44px 0 52px;border:0;border-radius:12px;display:flex;align-items:center;text-align:left;cursor:pointer;background:{{ mDdBg }};box-shadow:{{ mSelRing }};font-family:inherit;font-size:16px;color:{{ mSelColor }};transition:box-shadow .3s,background-color .2s" style-hover="background:rgba(255,255,255,.07)">
             <span aria-hidden="true" style="position:absolute;left:7px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:{{ mSelTile }};transition:background-color .2s"><img src="icons/{{ mSelIcon }}-{{ mSelIv }}.svg" alt="" style="width:17px;height:17px"></span>
@@ -514,7 +514,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
           </button>
           <sc-if value="{{ mDdOpen }}" hint-placeholder-val="{{ false }}">
             <div role="listbox" aria-labelledby="svc-lbl-m" style="position:absolute;left:0;right:0;top:calc(100% + 6px);padding:10px;border-radius:16px;background:linear-gradient(180deg,#0E2148,#081633);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 24px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:6px">
-              <span style="padding:2px 6px;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8FB8FF">Seguridad y tecnología</span>
+              <span style="padding:2px 6px;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8FB8FF">Seguridad y tecnología</span>
               <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px">
               <sc-for list="{{ mDdMain }}" as="o" hint-placeholder-count="0">
                 <button type="button" role="option" aria-selected="{{ o.sel }}" onClick="{{ o.pick }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 8px;border:0;border-radius:10px;cursor:pointer;text-align:left;font-family:inherit;font-size:13.5px;font-weight:500;line-height:1.2;letter-spacing:-0.1px;color:#fff;background:{{ o.bg }};box-shadow:{{ o.ring }};transition:background-color .15s" style-hover="background:rgba(143,184,255,.12)"><span style="width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;background:{{ o.tile }}"><img src="icons/{{ o.icon }}-{{ o.iv }}.svg" alt="" style="width:16px;height:16px"></span><span style="min-width:0">{{ o.label }}</span></button>
@@ -542,7 +542,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
             <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="display:flex;align-items:center;gap:10px"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">03</span>Mensaje <span style="color:rgba(255,255,255,.45);font-weight:400">(opcional)</span></span><textarea name="mensaje" rows="3" style="min-height:96px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font-family:inherit;font-size:16px;line-height:1.4;color:#fff;outline:none;resize:vertical" style-focus="border-color:#62D6F5;box-shadow:0 0 0 4px rgba(98,214,245,.16)"></textarea></label>
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:2px">
               <button type="submit" style="height:54px;padding:0 8px 0 24px;border:0;border-radius:12px;cursor:pointer;display:inline-flex;align-items:center;gap:18px;background:#2F6FE4;color:#fff;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:-0.2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 30px rgba(47,111,228,.4);transition:background-color .15s,transform .15s" style-hover="background-color:#2558BE" style-active="transform:scale(.97)">Enviar solicitud<span style="width:38px;height:38px;border-radius:12px;background:#fff;display:grid;place-items:center"><img src="icons/arrow-n.svg" alt="" style="width:17px;height:17px"></span></button>
-              <span style="display:flex;align-items:center;gap:7px;font-size:13px;color:rgba(255,255,255,.55)"><img src="icons/lock-l.svg" alt="" style="width:14px;height:14px">Usamos tus datos solo para responder tu solicitud.</span>
+              <span style="display:flex;align-items:center;gap:7px;font-size:13px;color:rgba(255,255,255,.55)"><img src="icons/lock-l.svg" alt="" style="width:14px;height:14px">Usamos tus datos solo para responder tu solicitud.</span>
             </div>
           </form>
         </sc-if>
@@ -550,7 +550,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
           <div style="min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center">
             <img loading="lazy" decoding="async" src="icons/check-l.svg" alt="" style="width:44px;height:44px">
             <div style="font-family:'Rubik',sans-serif;font-weight:400;font-size:28px;letter-spacing:-0.03em">Solicitud enviada</div>
-            <div style="font-size:14px;color:rgba(255,255,255,.6)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</div>
+            <div style="font-size:14px;color:rgba(255,255,255,.6)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</div>
           </div>
         </sc-if>
       </div>
@@ -561,7 +561,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
 <footer data-screen-label="09 Footer" style="position:relative;overflow:hidden;background:#1D335A;color:#fff">
   <div style="position:relative;max-width:1400px;margin:0 auto;padding:clamp(24px,3vw,40px) clamp(20px,4vw,60px) 0;display:flex;flex-direction:column;gap:clamp(48px,5vw,72px)">
     <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 48px;padding-bottom:clamp(40px,4vw,56px);position:relative">
-      <h2 style="margin:0;max-width:640px;font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.06;letter-spacing:-0.04em;text-wrap:balance">¿Listo para proteger <strong style="font-weight:600">tu operación?</strong></h2>
+      <h2 style="margin:0;max-width:640px;font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.06;letter-spacing:-0.04em;text-wrap:balance">¿Listo para proteger <strong style="font-weight:600">tu operación?</strong></h2>
       <div style="display:flex;flex-wrap:wrap;gap:12px">
         <button onClick="{{ openPanel }}" style="height:54px;padding:0 8px 0 24px;border:0;border-radius:12px;corner-shape:superellipse(1.5);cursor:pointer;display:inline-flex;align-items:center;gap:18px;background:#2F6FE4;color:#fff;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:-0.2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 8px 28px rgba(47,111,228,.35);transition:background-color .15s,transform .15s" style-hover="background-color:#2558BE" style-active="transform:scale(.96)">Cotizar proyecto<span style="width:38px;height:38px;border-radius:12px;background:#fff;display:grid;place-items:center"><img loading="lazy" decoding="async" src="icons/arrow-n.svg" alt="" style="width:17px;height:17px"></span></button>
         <a href="https://wa.me/56939554606" style="height:54px;padding:0 22px;border-radius:12px;corner-shape:superellipse(1.5);display:inline-flex;align-items:center;gap:10px;color:#fff;font-size:16px;font-weight:500;letter-spacing:-0.2px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3);transition:box-shadow .15s,transform .15s" style-hover="box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);color:#fff" style-active="transform:scale(.96)"><img loading="lazy" decoding="async" src="icons/whatsapp-w.svg" alt="" style="width:19px;height:19px">WhatsApp</a>
@@ -571,31 +571,31 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     <div data-reveal="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px 32px">
       <div style="display:flex;flex-direction:column;gap:18px;grid-column:span 1;min-width:0">
         <img loading="lazy" decoding="async" src="assets/a4-stacked-white.png" alt="Alpha4 Industrial Services" style="height:84px;width:auto;align-self:flex-start">
-        <p style="margin:0;max-width:280px;font-size:15px;line-height:1.45;letter-spacing:-0.2px;color:rgba(255,255,255,.6);text-wrap:pretty">Seguridad privada, televigilancia con IA y aseo industrial para empresas en todo Chile.</p>
+        <p style="margin:0;max-width:280px;font-size:15px;line-height:1.45;letter-spacing:-0.2px;color:rgba(255,255,255,.6);text-wrap:pretty">Seguridad privada, televigilancia con IA y aseo industrial para empresas en todo Chile.</p>
         <div style="display:flex;align-items:center;gap:10px">
           <span style="width:34px;height:34px;border-radius:12px;background:rgba(98,214,245,.12);display:grid;place-items:center;flex:none"><img loading="lazy" decoding="async" src="icons/shield-l.svg" alt="" style="width:18px;height:18px"></span>
-          <span style="font-size:13px;line-height:1.3;color:rgba(255,255,255,.75)">Empresa autorizada<br>OS10 de Carabineros</span>
+          <span style="font-size:13px;line-height:1.3;color:rgba(255,255,255,.75)">Empresa autorizada<br>OS10 de Carabineros</span>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:0">
         <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:#8FB8FF;margin-bottom:4px">Servicios</span>
-        <a href="servicios.html#televigilancia" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Televigilancia con IA</a>
-        <a href="servicios.html#guardias" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Guardias de seguridad</a>
+        <a href="servicios.html#televigilancia" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Televigilancia con IA</a>
+        <a href="servicios.html#guardias" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Guardias de seguridad</a>
         <a href="servicios.html#aseo" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Aseo industrial</a>
-        <a href="servicios.html" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Protección de campos</a>
+        <a href="servicios.html" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Protección de campos</a>
         <a href="servicios.html#seguridad-electronica" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Seguridad electrónica</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:0">
         <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:#8FB8FF;margin-bottom:4px">Empresa</span>
         <a href="nosotros.html" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Nosotros</a>
         <a href="#cotizar" onClick="{{ openPanel }}" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Cotizar</a>
-        <a href="mailto:postulaciones@alpha4.cl" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Trabaja con nosotros</a>
+        <a href="mailto:postulaciones@alpha4.cl" style="padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff">Trabaja con nosotros</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:0">
         <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:#8FB8FF;margin-bottom:4px">Contacto</span>
         <a href="https://wa.me/56939554606" style="display:flex;align-items:center;gap:10px;padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff"><img loading="lazy" decoding="async" src="icons/whatsapp-l.svg" alt="" style="width:17px;height:17px">+56 9 3955 4606</a>
         <a href="mailto:ventas@alpha4.cl" style="display:flex;align-items:center;gap:10px;padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff"><img loading="lazy" decoding="async" src="icons/mail-l.svg" alt="" style="width:17px;height:17px">ventas@alpha4.cl</a>
-        <span style="display:flex;align-items:center;gap:10px;padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px"><img loading="lazy" decoding="async" src="icons/clock-l.svg" alt="" style="width:17px;height:17px">Lun a vie, 9:00 a 19:00</span>
+        <span style="display:flex;align-items:center;gap:10px;padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px"><img loading="lazy" decoding="async" src="icons/clock-l.svg" alt="" style="width:17px;height:17px">Lun a vie, 9:00 a 19:00</span>
         <a href="https://instagram.com" style="display:flex;align-items:center;gap:10px;padding:10px 0;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px;transition:color .15s" style-hover="color:#fff"><img loading="lazy" decoding="async" src="icons/instagram-l.svg" alt="" style="width:17px;height:17px">Instagram</a>
       </div>
     </div>
@@ -614,19 +614,19 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     <div role="dialog" aria-label="Chat de WhatsApp" style="position:fixed;right:clamp(16px,2vw,28px);bottom:calc(clamp(16px,2vw,28px) + 72px);z-index:40;width:min(360px,calc(100vw - 32px));border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 24px 60px rgba(6,18,41,.28),0 0 0 1px rgba(10,23,48,.08);font-family:inherit">
       <div style="display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:linear-gradient(180deg,#071533,#040C1E);color:#fff">
         <span style="position:relative;width:40px;height:40px;border-radius:50%;background:#030A18;display:grid;place-items:center;flex:none"><img loading="lazy" decoding="async" src="assets/a4-wings-white.png" alt="" style="width:26px;height:auto"><span style="position:absolute;right:0;bottom:0;width:10px;height:10px;border-radius:50%;background:#3DDC97;box-shadow:0 0 0 2px #071533"></span></span>
-        <span style="display:flex;flex-direction:column;gap:1px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600;letter-spacing:-0.2px">Alpha4 Industrial Services</span><span style="font-size:12px;color:rgba(255,255,255,.75)">En línea · responde en minutos</span></span>
+        <span style="display:flex;flex-direction:column;gap:1px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600;letter-spacing:-0.2px">Alpha4 Industrial Services</span><span style="font-size:12px;color:rgba(255,255,255,.75)">En línea · responde en minutos</span></span>
         <button onClick="{{ toggleWa }}" aria-label="Cerrar chat" style="width:32px;height:32px;border:0;border-radius:50%;background:transparent;cursor:pointer;display:grid;place-items:center" style-hover="background:rgba(255,255,255,.12)"><img loading="lazy" decoding="async" src="icons/close-w.svg" alt="" style="width:18px;height:18px"></button>
       </div>
       <div style="display:flex;flex-direction:column;gap:8px;padding:18px 14px;min-height:200px">
         <span style="align-self:center;padding:4px 10px;border-radius:12px;background:#F1F4F8;font-size:12px;color:rgba(10,23,48,.55)">Hoy</span>
-        <div style="align-self:flex-start;max-width:85%;padding:8px 10px 6px;border-radius:0 12px 12px 12px;background:#F1F4F8;font-size:14px;line-height:1.4;color:#0A1730">Hola, somos Alpha4 Industrial Services 👋<br>¿En qué podemos ayudarte?<span style="display:block;text-align:right;font-size:11px;color:rgba(10,23,48,.45);margin-top:2px">09:41</span></div>
+        <div style="align-self:flex-start;max-width:85%;padding:8px 10px 6px;border-radius:0 12px 12px 12px;background:#F1F4F8;font-size:14px;line-height:1.4;color:#0A1730">Hola, somos Alpha4 Industrial Services 👋<br>¿En qué podemos ayudarte?<span style="display:block;text-align:right;font-size:11px;color:rgba(10,23,48,.45);margin-top:2px">09:41</span></div>
         <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">
           <sc-for list="{{ waQuick }}" as="q" hint-placeholder-count="3">
             <a href="{{ q.href }}" target="_blank" rel="noopener" style="padding:7px 12px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(47,111,228,.35);color:#2F6FE4;font-size:13px;font-weight:500" style-hover="background:rgba(47,111,228,.08);color:#2558BE">{{ q.label }}</a>
           </sc-for>
         </div>
       </div>
-      <a href="https://wa.me/56939554606" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;margin:0 10px 10px;padding:6px 6px 6px 16px;border-radius:999px;background:#F1F4F8;color:rgba(10,23,48,.5);font-size:14px" style-hover="color:rgba(10,23,48,.7)">Escribe un mensaje<span style="margin-left:auto;width:38px;height:38px;border-radius:50%;background:#2F6FE4;display:grid;place-items:center"><img loading="lazy" decoding="async" src="icons/arrow-w.svg" alt="" style="width:17px;height:17px"></span></a>
+      <a href="https://wa.me/56939554606" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;margin:0 10px 10px;padding:6px 6px 6px 16px;border-radius:999px;background:#F1F4F8;color:rgba(10,23,48,.5);font-size:14px" style-hover="color:rgba(10,23,48,.7)">Escribe un mensaje<span style="margin-left:auto;width:38px;height:38px;border-radius:50%;background:#2F6FE4;display:grid;place-items:center"><img loading="lazy" decoding="async" src="icons/arrow-w.svg" alt="" style="width:17px;height:17px"></span></a>
     </div>
   </sc-if>
   <button onClick="{{ toggleWa }}" aria-label="Escríbenos por WhatsApp" style-hover="transform:translateY(-2px);background:#2558BE" style="position:fixed;right:clamp(16px,2vw,28px);bottom:clamp(16px,2vw,28px);z-index:40;width:58px;height:58px;border:0;padding:0;cursor:pointer;border-radius:20px;corner-shape:superellipse(1.5);display:grid;place-items:center;background:#2F6FE4;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 28px rgba(47,111,228,.35);transition:transform .2s cubic-bezier(.34,1.5,.64,1)" style-active="transform:scale(.95)">
@@ -659,7 +659,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="position:relative;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px clamp(20px,2.6vw,28px) 12px">
     <div style="display:flex;flex-direction:column;gap:7px">
             <div style="font-family:'Rubik',sans-serif;font-weight:300;font-size:28px;line-height:1.05;letter-spacing:-0.04em">Cotiza tu <strong style="font-weight:600">proyecto</strong></div>
-      <div style="font-size:13.5px;line-height:1.4;letter-spacing:-0.2px;color:rgba(255,255,255,.68);max-width:360px">Cuéntanos qué necesitas y diseñamos una solución a la medida de tu operación.</div>
+      <div style="font-size:13.5px;line-height:1.4;letter-spacing:-0.2px;color:rgba(255,255,255,.68);max-width:360px">Cuéntanos qué necesitas y diseñamos una solución a la medida de tu operación.</div>
     </div>
     <button onClick="{{ closePanel }}" aria-label="Cerrar" style="width:40px;height:40px;flex:none;border:0;border-radius:12px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);cursor:pointer;display:grid;place-items:center;transition:background-color .15s" style-hover="background-color:rgba(255,255,255,.16)"><img src="icons/close-w.svg" alt="" style="width:18px;height:18px"></button>
   </div>
@@ -669,7 +669,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <input type="hidden" name="pagina" value="home"><input type="hidden" name="origen" value="{{ origin }}">
         <sc-if value="{{ ddOpen }}" hint-placeholder-val="{{ false }}"><div onClick="{{ ddClose }}" style="position:fixed;inset:0;z-index:4"></div></sc-if>
         <div style="position:relative;z-index:5;display:flex;flex-direction:column;gap:8px">
-          <span id="svc-lbl" style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">01</span>Servicio de interés</span>
+          <span id="svc-lbl" style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">01</span>Servicio de interés</span>
           <input type="hidden" name="servicio" value="{{ selSvc }}">
           <button type="button" onClick="{{ ddToggle }}" aria-haspopup="listbox" aria-expanded="{{ ddExp }}" aria-labelledby="svc-lbl" style="position:relative;width:100%;height:48px;padding:0 44px 0 52px;border:0;border-radius:12px;display:flex;align-items:center;text-align:left;cursor:pointer;background:{{ ddBg }};box-shadow:{{ selRing }};font-family:inherit;font-size:16px;color:{{ selColor }};transition:box-shadow .3s,background-color .2s" style-hover="background:rgba(255,255,255,.07)">
             <span aria-hidden="true" style="position:absolute;left:7px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:{{ selTile }};transition:background-color .2s"><img src="icons/{{ selIcon }}-{{ selIv }}.svg" alt="" style="width:17px;height:17px"></span>
@@ -678,7 +678,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
           </button>
           <sc-if value="{{ ddOpen }}" hint-placeholder-val="{{ false }}">
             <div role="listbox" aria-labelledby="svc-lbl" style="position:absolute;left:0;right:0;top:calc(100% + 6px);padding:10px;border-radius:16px;background:linear-gradient(180deg,#0E2148,#081633);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 24px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:6px">
-              <span style="padding:2px 6px;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8FB8FF">Seguridad y tecnología</span>
+              <span style="padding:2px 6px;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8FB8FF">Seguridad y tecnología</span>
               <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px">
               <sc-for list="{{ ddMain }}" as="o" hint-placeholder-count="0">
                 <button type="button" role="option" aria-selected="{{ o.sel }}" onClick="{{ o.pick }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 8px;border:0;border-radius:10px;cursor:pointer;text-align:left;font-family:inherit;font-size:13.5px;font-weight:500;line-height:1.2;letter-spacing:-0.1px;color:#fff;background:{{ o.bg }};box-shadow:{{ o.ring }};transition:background-color .15s" style-hover="background:rgba(143,184,255,.12)"><span style="width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;background:{{ o.tile }}"><img src="icons/{{ o.icon }}-{{ o.iv }}.svg" alt="" style="width:16px;height:16px"></span><span style="min-width:0">{{ o.label }}</span></button>
@@ -706,7 +706,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="display:flex;align-items:center;gap:10px"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">03</span>Mensaje <span style="color:rgba(255,255,255,.45);font-weight:400">(opcional)</span></span><textarea name="mensaje" rows="2" placeholder="Ej: guardias para una planta en Talca, turno 24/7" style="min-height:70px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font-family:inherit;font-size:16px;line-height:1.4;color:#fff;outline:none;resize:vertical" style-focus="border-color:#62D6F5;box-shadow:0 0 0 4px rgba(98,214,245,.16)"></textarea></label>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:2px">
           <button type="submit" style="height:52px;padding:0 8px 0 22px;border:0;border-radius:12px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;background:#2F6FE4;color:#fff;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:-0.2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 30px rgba(47,111,228,.4);transition:background-color .15s,transform .15s" style-hover="background-color:#2558BE" style-active="transform:scale(.98)">Enviar solicitud<span style="width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center"><img src="icons/arrow-n.svg" alt="" style="width:17px;height:17px"></span></button>
-          <span style="display:flex;align-items:center;gap:7px;font-size:12.5px;color:rgba(255,255,255,.5)"><img src="icons/lock-l.svg" alt="" style="width:14px;height:14px">Usamos tus datos solo para responder tu solicitud.</span>
+          <span style="display:flex;align-items:center;gap:7px;font-size:12.5px;color:rgba(255,255,255,.5)"><img src="icons/lock-l.svg" alt="" style="width:14px;height:14px">Usamos tus datos solo para responder tu solicitud.</span>
         </div>
       </form>
     </sc-if>
@@ -714,7 +714,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div style="min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center">
         <span style="width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:rgba(61,220,151,.12);box-shadow:inset 0 0 0 1px rgba(61,220,151,.4)"><img src="icons/check-l.svg" alt="" style="width:30px;height:30px"></span>
         <div style="font-family:'Rubik',sans-serif;font-weight:400;font-size:28px;letter-spacing:-0.03em">Solicitud enviada</div>
-        <div style="font-size:14px;color:rgba(255,255,255,.62)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.62)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</div>
       </div>
     </sc-if>
   </div>
@@ -1007,17 +1007,17 @@ class Component extends DCLogic {
       svCount: '0' + (1 + Math.round((this.state.svP || 0) * 5)) + ' / 06', svProg: (100 / 6 + (this.state.svP || 0) * 500 / 6).toFixed(1) + '%',
       camposRows, industRows,
       techItems: [
-        ['chart', 'A4 Analytics', 'Gestión de datos y aplicaciones integradas para apoyar tu operación.'],
-        ['wifi', 'Redes y telecomunicaciones', 'Instalación de redes y conectividad profesional con infraestructura certificada.'],
-        ['tractor', 'Movimiento de tierra y tala controlada', 'Excavación, nivelación, compactación, despeje y protección de infraestructura.'],
-        ['puzzle', 'Soluciones a medida', 'Diseño e integración según las necesidades de tu operación.']
+        ['chart', 'A4 Analytics', 'Gestión de datos y aplicaciones integradas para apoyar tu operación.'],
+        ['wifi', 'Redes y telecomunicaciones', 'Instalación de redes y conectividad profesional con infraestructura certificada.'],
+        ['tractor', 'Movimiento de tierra y tala controlada', 'Excavación, nivelación, compactación, despeje y protección de infraestructura.'],
+        ['puzzle', 'Soluciones a medida', 'Diseño e integración según las necesidades de tu operación.']
       ].map(([icon, title, desc], i) => ({ icon, title, desc, delay: i * 90 })),
       loaderOn: this.state.ld !== 2, loaderOp: this.state.ld === 1 ? 0 : 1, loaderBlur: this.state.ld === 1 ? '12px' : '0px', loaderPe: this.state.ld === 1 ? 'none' : 'auto',
       moreServices, zones, camRows, guardRows, aseoRows, sectors, binary: this.bin,
       steps: [
-        { n: '01', title: 'Detectamos', desc: 'Cámaras con inteligencia artificial y guardias en terreno identifican cualquier riesgo en tiempo real.' },
-        { n: '02', title: 'Verificamos', desc: 'Nuestra central 24/7 revisa cada alerta y descarta las falsas alarmas.' },
-        { n: '03', title: 'Activamos el protocolo', desc: 'Disuasión en el lugar, aviso a tu equipo y conexión directa con Carabineros.' }
+        { n: '01', title: 'Detectamos', desc: 'Cámaras con inteligencia artificial y guardias en terreno identifican cualquier riesgo en tiempo real.' },
+        { n: '02', title: 'Verificamos', desc: 'Nuestra central 24/7 revisa cada alerta y descarta las falsas alarmas.' },
+        { n: '03', title: 'Activamos el protocolo', desc: 'Disuasión en el lugar, aviso a tu equipo y conexión directa con Carabineros.' }
       ].map((s, i) => ({ ...s, delay: i * 120 })),
       row1: r1.concat(r1), row2: r2.concat(r2), brandsLoop: brands.concat(brands),
       techLogos: (l => l.concat(l))([
@@ -1028,7 +1028,7 @@ class Component extends DCLogic {
       c1Down: this.tDown('c1'), c1Move: this.tMove('c1'), c1Up: this.tUp('c1'), c1Enter: () => { this.tk.c1.hover = true; }, c1Leave: () => { this.tk.c1.hover = false; this.tk.c1.drag = false; },
       c2Down: this.tDown('c2'), c2Move: this.tMove('c2'), c2Up: this.tUp('c2'), c2Enter: () => { this.tk.c2.hover = true; }, c2Leave: () => { this.tk.c2.hover = false; this.tk.c2.drag = false; },
       bDown: this.tDown('b'), bMove: this.tMove('b'), bUp: this.tUp('b'), bEnter: () => { this.tk.b.hover = true; }, bLeave: () => { this.tk.b.hover = false; this.tk.b.drag = false; },
-      serviceOptions: this.SVC_OPTS = ['Televigilancia con IA', 'Guardias de seguridad', 'Aseo corporativo', 'Aseo industrial especializado', 'Servicios especiales de protección de campos', 'Seguridad electrónica'].concat(moreServices.map(s => s.title)),
+      serviceOptions: this.SVC_OPTS = ['Televigilancia con IA', 'Guardias de seguridad', 'Aseo corporativo', 'Aseo industrial especializado', 'Servicios especiales de protección de campos', 'Seguridad electrónica'].concat(moreServices.map(s => s.title)),
       showMascot: this.props.showMascot ?? false,
       mainForm: !sentMain, sentMain, origin: this.state.origin || 'panel-home', panelForm: !sentPanel, sentPanel,
       submitMain: e => { e.preventDefault(); this.setState({ sentMain: true }); },

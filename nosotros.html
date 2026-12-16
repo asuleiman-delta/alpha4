@@ -81,8 +81,8 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="position:relative;width:100%;max-width:1400px;margin:0 auto;padding:124px clamp(20px,4vw,60px) clamp(44px,5vw,72px)">
     <div style="max-width:620px;display:flex;flex-direction:column;gap:clamp(14px,1.4vw,20px)">
       <div data-hero="1" style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#8FB8FF">Nosotros</div>
-      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,4vw,58px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">La tecnología protege. <strong style="font-weight:600">El equipo hace la diferencia</strong></h1>
-      <p data-hero="1" style="margin:0;max-width:500px;font-size:clamp(16px,1.3vw,18px);line-height:1.42;letter-spacing:-0.4px;color:rgba(255,255,255,.78);text-wrap:pretty">Somos una empresa de seguridad y servicios industriales con un equipo multidisciplinario, roles definidos y supervisión permanente.</p>
+      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,4vw,58px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">La tecnología protege. <strong style="font-weight:600">El equipo hace la diferencia</strong></h1>
+      <p data-hero="1" style="margin:0;max-width:500px;font-size:clamp(16px,1.3vw,18px);line-height:1.42;letter-spacing:-0.4px;color:rgba(255,255,255,.78);text-wrap:pretty">Somos una empresa de seguridad y servicios industriales con un equipo multidisciplinario, roles definidos y supervisión permanente.</p>
       <img data-hero="1" src="assets/10-anos-white.png" alt="10 años, líderes en calidad y servicio" style="height:clamp(48px,5vw,62px);width:auto;align-self:flex-start;margin-top:4px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))">
     </div>
   </div>
@@ -90,39 +90,17 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
 </sc-if>
 
 <sc-if value="{{ heroNew }}" hint-placeholder-val="{{ true }}">
-<section id="top" data-screen-label="01 Hero Nosotros · Equipo" style="position:relative;overflow:hidden;background:#030A18;color:#fff;min-height:{{ heroMinH }};display:flex;flex-direction:column">
-  <sc-if value="{{ heroWide }}" hint-placeholder-val="{{ true }}">
-    <img src="assets/hero-servicios/equipo-alpha4-noche-v2.jpg" alt="Equipo de Alpha4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 18%">
-    <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,24,.92) 0%,rgba(3,10,24,.7) 34%,rgba(3,10,24,.15) 58%,rgba(3,10,24,0) 72%),linear-gradient(180deg,rgba(3,10,24,.55) 0%,rgba(3,10,24,0) 22%,rgba(3,10,24,0) 62%,rgba(3,10,24,.85) 100%)"></div>
-  </sc-if>
+<section id="top" data-screen-label="01 Hero Nosotros · Planta" style="position:relative;overflow:hidden;background:#030A18;color:#fff;min-height:{{ heroMinH }};display:flex;flex-direction:column">
+  <img src="assets/hero-servicios/fondo-planta-azul.jpg" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 58%;filter:saturate(.85) contrast(1.05)">
+  <div aria-hidden="true" style="position:absolute;inset:0;background:#0B2A6B;mix-blend-mode:color;opacity:.55"></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,24,.94) 0%,rgba(3,10,24,.82) 40%,rgba(3,10,24,.5) 72%,rgba(3,10,24,.42) 100%),linear-gradient(180deg,rgba(3,10,24,.6) 0%,rgba(3,10,24,0) 25%,rgba(3,10,24,0) 60%,rgba(3,10,24,.88) 100%)"></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 18% 60%,rgba(47,111,228,.2),rgba(47,111,228,0) 70%)"></div>
   <div style="position:relative;flex:1;width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px);display:flex;flex-direction:column">
-    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,1.4vw,20px);padding:{{ heroTextPad }};max-width:580px">
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,1.4vw,20px);padding:{{ heroTextPad }};max-width:780px">
       <div data-hero="1" style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#8FB8FF">Nosotros</div>
-      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,4vw,58px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">La tecnología protege. <strong style="font-weight:600">El equipo hace la diferencia</strong></h1>
-      <p data-hero="1" style="margin:0;max-width:500px;font-size:clamp(16px,1.3vw,18px);line-height:1.42;letter-spacing:-0.4px;color:rgba(255,255,255,.8);text-wrap:pretty">Somos una empresa de seguridad y servicios industriales con un equipo multidisciplinario, roles definidos y supervisión permanente.</p>
+      <h1 data-hero="1" style="margin:0;font-weight:300;font-size:clamp(34px,4vw,58px);line-height:1.05;letter-spacing:-0.04em;color:#fff;text-wrap:balance">La tecnología protege. <strong style="font-weight:600">El equipo hace la diferencia</strong></h1>
+      <p data-hero="1" style="margin:0;max-width:500px;font-size:clamp(16px,1.3vw,18px);line-height:1.42;letter-spacing:-0.4px;color:rgba(255,255,255,.8);text-wrap:pretty">Somos una empresa de seguridad y servicios industriales con un equipo multidisciplinario, roles definidos y supervisión permanente.</p>
       <img data-hero="1" src="assets/10-anos-white.png" alt="10 años, líderes en calidad y servicio" style="height:clamp(48px,5vw,62px);width:auto;align-self:flex-start;margin-top:8px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))">
-    </div>
-    <sc-if value="{{ heroNarrow }}" hint-placeholder-val="{{ false }}">
-      <div style="position:relative;margin:0 calc(-1 * clamp(20px,4vw,60px));aspect-ratio:4/3;overflow:hidden">
-        <img src="assets/hero-servicios/equipo-alpha4-noche-v2.jpg" alt="Equipo de Alpha4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 30%">
-        <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,#030A18 0%,rgba(3,10,24,0) 22%,rgba(3,10,24,0) 70%,#030A18 100%)"></span>
-      </div>
-    </sc-if>
-    <div data-hero="1">
-      <div class="a4-mqx-wrap" style="position:relative;margin:{{ mqMargin }};padding:6px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)">
-        <div class="a4-mqx" style="display:flex;width:max-content;animation:mqLeft 46s linear infinite" style-hover="animation-play-state:paused">
-          <ul aria-label="Nuestros servicios" style="list-style:none;margin:0;padding:0;display:flex">
-            <sc-for list="{{ teamSvcs }}" as="c" hint-placeholder-count="6">
-              <li style="flex:none;display:flex;align-items:center;gap:10px;height:58px;margin-right:10px;padding:0 18px 0 10px;border-radius:16px;background:rgba(10,27,61,.8);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 14px 34px rgba(0,0,0,.35);white-space:nowrap"><span style="width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;background:#2F6FE4;box-shadow:inset 0 1px 0 rgba(255,255,255,.2)"><img src="icons/{{ c.icon }}-w.svg" alt="" style="width:19px;height:19px"></span><span style="font-size:15px;font-weight:500;letter-spacing:-0.2px;color:#fff">{{ c.title }}</span></li>
-            </sc-for>
-          </ul>
-          <ul aria-hidden="true" style="list-style:none;margin:0;padding:0;display:flex">
-            <sc-for list="{{ teamSvcs }}" as="c" hint-placeholder-count="6">
-              <li style="flex:none;display:flex;align-items:center;gap:10px;height:58px;margin-right:10px;padding:0 18px 0 10px;border-radius:16px;background:rgba(10,27,61,.8);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 14px 34px rgba(0,0,0,.35);white-space:nowrap"><span style="width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;background:#2F6FE4;box-shadow:inset 0 1px 0 rgba(255,255,255,.2)"><img src="icons/{{ c.icon }}-w.svg" alt="" style="width:19px;height:19px"></span><span style="font-size:15px;font-weight:500;letter-spacing:-0.2px;color:#fff">{{ c.title }}</span></li>
-            </sc-for>
-          </ul>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -144,12 +122,12 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,80px);align-items:center">
     <div data-reveal="1" style="display:flex;flex-direction:column;gap:18px;max-width:640px">
       <h2 style="margin:0;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-0.035em;color:#0A1730">Nuestra historia</h2>
-      <div style="font-size:clamp(17px,1.4vw,20px);font-weight:500;line-height:1.3;letter-spacing:-0.3px;color:#0A1730">Alpha4 | Seguridad y servicios industriales desde 2016</div>
+      <div style="font-size:clamp(17px,1.4vw,20px);font-weight:500;line-height:1.3;letter-spacing:-0.3px;color:#0A1730">Alpha4 | Seguridad y servicios industriales desde 2016</div>
       <div style="display:flex;flex-direction:column;gap:14px;max-height:clamp(260px,30vw,340px);overflow-y:auto;padding-right:14px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(47,111,228,.35) transparent;-webkit-mask-image:linear-gradient(180deg,#000 85%,transparent);mask-image:linear-gradient(180deg,#000 85%,transparent);font-size:clamp(15px,1.15vw,17px);line-height:1.55;letter-spacing:-0.2px;color:rgba(10,23,48,.72)">
-        <p style="margin:0;text-wrap:pretty">Alpha4 nació en 2016 en la Región del Maule, donde fuimos pioneros en televigilancia. A lo largo de más de diez años ampliamos nuestra presencia a gran parte de Chile y asumimos nuevas responsabilidades en las instalaciones de nuestros clientes. Hoy, empresas de distintos tamaños, desde el comercio hasta la gran industria, confían en nosotros para proteger a sus personas, resguardar sus instalaciones y apoyar su operación diaria.</p>
-        <p style="margin:0;text-wrap:pretty">En seguridad, combinamos el trabajo de los guardias en terreno con una central de televigilancia que opera las 24 horas con apoyo de inteligencia artificial. Nuestro equipo técnico implementa sistemas de seguridad electrónica y alarmas de incendio, automatiza accesos y desarrolla proyectos eléctricos, de redes y de telecomunicaciones.</p>
-        <p style="margin:0;text-wrap:pretty">Nuestra experiencia en terreno también se extiende al aseo corporativo y a la limpieza industrial especializada. En las plantas productivas, nuestras cuadrillas apoyan tanto la operación habitual como las paradas programadas. Para ello contamos con personal calificado y maquinaria que permite trabajar en altura, llegar a puntos de difícil acceso y remover residuos propios de cada proceso.</p>
-        <p style="margin:0;text-wrap:pretty">Este crecimiento ha sido posible gracias a un equipo multidisciplinario que reúne experiencia técnica, capacidad operativa y respaldo logístico. Nuestra forma de trabajar se refleja en la calidad con que ejecutamos cada servicio y en la cercanía con que seguimos atendiendo a nuestros clientes después de la puesta en marcha.</p>
+        <p style="margin:0;text-wrap:pretty">Alpha4 nació en 2016 en la Región del Maule, donde fuimos pioneros en televigilancia. A lo largo de más de diez años ampliamos nuestra presencia a gran parte de Chile y asumimos nuevas responsabilidades en las instalaciones de nuestros clientes. Hoy, empresas de distintos tamaños, desde el comercio hasta la gran industria, confían en nosotros para proteger a sus personas, resguardar sus instalaciones y apoyar su operación diaria.</p>
+        <p style="margin:0;text-wrap:pretty">En seguridad, combinamos el trabajo de los guardias en terreno con una central de televigilancia que opera las 24 horas con apoyo de inteligencia artificial. Nuestro equipo técnico implementa sistemas de seguridad electrónica y alarmas de incendio, automatiza accesos y desarrolla proyectos eléctricos, de redes y de telecomunicaciones.</p>
+        <p style="margin:0;text-wrap:pretty">Nuestra experiencia en terreno también se extiende al aseo corporativo y a la limpieza industrial especializada. En las plantas productivas, nuestras cuadrillas apoyan tanto la operación habitual como las paradas programadas. Para ello contamos con personal calificado y maquinaria que permite trabajar en altura, llegar a puntos de difícil acceso y remover residuos propios de cada proceso.</p>
+        <p style="margin:0;text-wrap:pretty">Este crecimiento ha sido posible gracias a un equipo multidisciplinario que reúne experiencia técnica, capacidad operativa y respaldo logístico. Nuestra forma de trabajar se refleja en la calidad con que ejecutamos cada servicio y en la cercanía con que seguimos atendiendo a nuestros clientes después de la puesta en marcha.</p>
       </div>
     </div>
     <figure data-reveal="1" data-delay="120" style="position:relative;margin:0;border-radius:28px;overflow:hidden;aspect-ratio:{{ histAr }};background:#0A1A3E;box-shadow:0 30px 70px rgba(10,23,48,.18)">
@@ -158,7 +136,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <figcaption style="position:absolute;left:clamp(12px,1.6vw,20px);right:clamp(12px,1.6vw,20px);bottom:clamp(12px,1.6vw,20px);display:flex;align-items:flex-end;justify-content:space-between;gap:10px">
         <div style="display:flex;align-items:center;gap:10px;min-width:0;padding:8px 14px 8px 8px;border-radius:16px;background:rgba(3,10,24,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);color:#fff">
           <img src="assets/carabineros.png" alt="Logo Carabineros de Chile" style="height:clamp(34px,4vw,46px);width:auto;flex:none">
-          <span style="font-size:clamp(12px,1.1vw,14px);line-height:1.3;letter-spacing:-0.2px;max-width:170px">Empresa autorizada por <strong style="font-weight:600">OS10 de Carabineros</strong></span>
+          <span style="font-size:clamp(12px,1.1vw,14px);line-height:1.3;letter-spacing:-0.2px;max-width:170px">Empresa autorizada por <strong style="font-weight:600">OS10 de Carabineros</strong></span>
         </div>
         <img src="assets/10-anos-white.png" alt="10 años, líderes en calidad y servicio" style="height:clamp(48px,5vw,66px);width:auto;flex:none;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))">
       </figcaption>
@@ -169,12 +147,12 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
 <section id="estructura" data-screen-label="04 Estructura" style="padding:clamp(40px,5vw,72px) 0 clamp(88px,10vw,140px)">
   <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px)">
     <div data-reveal="1" style="display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:clamp(36px,4.4vw,64px)">
-      <h2 style="margin:0;max-width:860px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Una estructura preparada para responder</h2>
-      <p style="margin:0;max-width:640px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(10,23,48,.62);text-wrap:pretty">Gestión, supervisión y soporte organizados por funciones críticas, para operar en entornos industriales de alta exigencia.</p>
+      <h2 style="margin:0;max-width:860px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Una estructura preparada para responder</h2>
+      <p style="margin:0;max-width:640px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(10,23,48,.62);text-wrap:pretty">Gestión, supervisión y soporte organizados por funciones críticas, para operar en entornos industriales de alta exigencia.</p>
     </div>
 
     <div data-reveal="1" style="position:relative;border-radius:28px;padding:clamp(10px,1vw,12px);background:#F3F5F8">
-      <div style="display:flex;align-items:center;gap:14px;padding:clamp(14px,1.6vw,18px) clamp(14px,1.6vw,22px);border-radius:20px;background:linear-gradient(180deg,#0B1F45,#040C1E);color:#fff;box-shadow:inset 0 0 0 1px rgba(143,184,255,.18)"><span style="width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(143,184,255,.12);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22)"><img src="icons/users-l.svg" alt="" style="width:20px;height:20px"></span><h3 style="margin:0;font-size:clamp(20px,1.8vw,24px);font-weight:400;letter-spacing:-0.02em">Dirección y liderazgo</h3></div>
+      <div style="display:flex;align-items:center;gap:14px;padding:clamp(14px,1.6vw,18px) clamp(14px,1.6vw,22px);border-radius:20px;background:linear-gradient(180deg,#0B1F45,#040C1E);color:#fff;box-shadow:inset 0 0 0 1px rgba(143,184,255,.18)"><span style="width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(143,184,255,.12);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22)"><img src="icons/users-l.svg" alt="" style="width:20px;height:20px"></span><h3 style="margin:0;font-size:clamp(20px,1.8vw,24px);font-weight:400;letter-spacing:-0.02em">Dirección y liderazgo</h3></div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(8px,1vw,12px);margin-top:clamp(8px,1vw,12px);align-items:start">
         <sc-for list="{{ leaders }}" as="p" hint-placeholder-count="3">
           <div onMouseEnter="{{ p.enter }}" onMouseLeave="{{ p.leave }}" onFocus="{{ p.enter }}" onClick="{{ p.enter }}" style="position:relative;height:164px;border-radius:20px;background:#fff;overflow:hidden;box-shadow:{{ p.ring }};transform:translateY({{ p.lift }});transition:box-shadow .35s cubic-bezier(.25,0,0,1),transform .35s cubic-bezier(.25,0,0,1)">
@@ -207,7 +185,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     </div>
 
     <div data-reveal="1" style="position:relative;border-radius:28px;padding:clamp(10px,1vw,12px);background:#F3F5F8">
-      <div style="display:flex;align-items:center;gap:14px;padding:clamp(14px,1.6vw,18px) clamp(14px,1.6vw,22px);border-radius:20px;background:linear-gradient(180deg,#0B1F45,#040C1E);color:#fff;box-shadow:inset 0 0 0 1px rgba(143,184,255,.18)"><span style="width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(143,184,255,.12);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22)"><img src="icons/layers-l.svg" alt="" style="width:20px;height:20px"></span><h3 style="margin:0;font-size:clamp(20px,1.8vw,24px);font-weight:400;letter-spacing:-0.02em">Supervisión y áreas clave</h3></div>
+      <div style="display:flex;align-items:center;gap:14px;padding:clamp(14px,1.6vw,18px) clamp(14px,1.6vw,22px);border-radius:20px;background:linear-gradient(180deg,#0B1F45,#040C1E);color:#fff;box-shadow:inset 0 0 0 1px rgba(143,184,255,.18)"><span style="width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(143,184,255,.12);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22)"><img src="icons/layers-l.svg" alt="" style="width:20px;height:20px"></span><h3 style="margin:0;font-size:clamp(20px,1.8vw,24px);font-weight:400;letter-spacing:-0.02em">Supervisión y áreas clave</h3></div>
       <div style="display:grid;grid-template-columns:{{ teamCols }};gap:clamp(8px,1vw,12px);margin-top:clamp(8px,1vw,12px)">
         <sc-for list="{{ team }}" as="p" hint-placeholder-count="6">
           <div style="display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:center;padding:clamp(16px,1.6vw,22px);border-radius:20px;background:#fff">
@@ -227,7 +205,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="position:relative;max-width:1400px;margin:0 auto;border-radius:clamp(24px,2.4vw,32px);overflow:hidden;background:#1D335A;color:#fff">
     <img aria-hidden="true" src="assets/a4-wings-white.png" alt="" style="position:absolute;right:-8%;top:-10%;width:min(680px,62%);height:auto;opacity:.05;pointer-events:none;user-select:none">
     <div style="position:relative;padding:clamp(28px,5vw,72px) clamp(18px,5vw,72px);display:flex;flex-direction:column;gap:clamp(32px,4vw,56px)">
-      <h2 data-reveal="1" style="margin:0;max-width:820px;font-weight:300;font-size:clamp(32px,4vw,54px);line-height:1.08;letter-spacing:-0.04em;text-wrap:balance">Personas, procesos y tecnología <strong style="font-weight:600">trabajando en una sola dirección</strong></h2>
+      <h2 data-reveal="1" style="margin:0;max-width:820px;font-weight:300;font-size:clamp(32px,4vw,54px);line-height:1.08;letter-spacing:-0.04em;text-wrap:balance">Personas, procesos y tecnología <strong style="font-weight:600">trabajando en una sola dirección</strong></h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px">
         <sc-for list="{{ pillars }}" as="it" hint-placeholder-count="4">
           <div data-reveal="1" data-delay="{{ it.delay }}" style="display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:transform .35s cubic-bezier(.25,0,0,1),box-shadow .35s" style-hover="transform:translateY(-4px);box-shadow:inset 0 0 0 1px rgba(143,184,255,.4),0 18px 40px rgba(3,10,24,.35)">
@@ -251,7 +229,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="max-width:1400px;margin:0 auto;padding:0 clamp(20px,4vw,60px)">
     <div data-reveal="1" style="display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:clamp(32px,4vw,56px)">
       <div style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;color:#416180">Testimonios</div>
-      <h2 style="margin:0;max-width:860px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Lo que dicen quienes confían en nosotros</h2>
+      <h2 style="margin:0;max-width:860px;font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-0.035em;color:#0A1730;text-wrap:balance">Lo que dicen quienes confían en nosotros</h2>
     </div>
 
     <div data-reveal="1" onMouseEnter="{{ tEnter }}" onMouseLeave="{{ tLeave }}" onFocus="{{ tEnter }}" onBlur="{{ tLeave }}" onTouchStart="{{ tTouchStart }}" onTouchEnd="{{ tTouchEnd }}" style="overflow:hidden;margin:-8px;padding:8px">
@@ -305,8 +283,8 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     <div aria-hidden="true" style="position:absolute;left:4%;right:4%;bottom:0;height:1px;background:linear-gradient(90deg,rgba(98,214,245,0),rgba(98,214,245,.9) 30%,#9FE8FF 50%,rgba(98,214,245,.9) 70%,rgba(98,214,245,0));box-shadow:0 0 12px 1px rgba(98,214,245,.55),0 0 40px 4px rgba(47,111,228,.35)"></div>
     <div style="position:relative;padding:clamp(48px,6vw,80px) clamp(20px,5vw,72px);display:flex;flex-direction:column;align-items:center;gap:18px;max-width:680px">
       <img aria-hidden="true" src="assets/a4-wings-white.png" alt="" style="height:clamp(30px,3vw,40px);width:auto;margin-bottom:6px;filter:drop-shadow(0 6px 24px rgba(98,214,245,.55))">
-      <h2 style="margin:0;font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.06;letter-spacing:-0.04em;text-wrap:balance">Conversemos sobre <strong style="font-weight:600">tu operación</strong></h2>
-      <p style="margin:0;max-width:440px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(255,255,255,.8);text-wrap:pretty">Cuéntanos qué necesitas y diseñamos juntos una solución a la medida de tu industria.</p>
+      <h2 style="margin:0;font-weight:300;font-size:clamp(34px,4.2vw,56px);line-height:1.06;letter-spacing:-0.04em;text-wrap:balance">Conversemos sobre <strong style="font-weight:600">tu operación</strong></h2>
+      <p style="margin:0;max-width:440px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;letter-spacing:-0.4px;color:rgba(255,255,255,.8);text-wrap:pretty">Cuéntanos qué necesitas y diseñamos juntos una solución a la medida de tu industria.</p>
       <button onClick="{{ openPanel }}" style="margin-top:8px;height:54px;padding:0 8px 0 24px;border:0;border-radius:12px;cursor:pointer;display:inline-flex;align-items:center;gap:18px;background:#2F6FE4;color:#fff;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:-0.2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 8px 28px rgba(47,111,228,.35);transition:background-color .15s,transform .15s" style-hover="background-color:#2558BE" style-active="transform:scale(.96)">Cotizar proyecto<span style="width:38px;height:38px;border-radius:12px;background:#fff;display:grid;place-items:center"><img src="icons/arrow-n.svg" alt="" style="width:17px;height:17px"></span></button>
     </div>
   </div>
@@ -317,10 +295,10 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
     <div data-reveal="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px 32px">
       <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
         <img src="assets/a4-stacked-white.png" alt="Alpha4 Industrial Services" style="height:84px;width:auto;align-self:flex-start">
-        <p style="margin:0;max-width:280px;font-size:15px;line-height:1.45;letter-spacing:-0.2px;color:rgba(255,255,255,.6);text-wrap:pretty">Seguridad privada, televigilancia con IA y aseo industrial para empresas en todo Chile.</p>
+        <p style="margin:0;max-width:280px;font-size:15px;line-height:1.45;letter-spacing:-0.2px;color:rgba(255,255,255,.6);text-wrap:pretty">Seguridad privada, televigilancia con IA y aseo industrial para empresas en todo Chile.</p>
         <div style="display:flex;align-items:center;gap:10px">
           <span style="width:34px;height:34px;border-radius:12px;background:rgba(98,214,245,.12);display:grid;place-items:center;flex:none"><img src="icons/shield-l.svg" alt="" style="width:18px;height:18px"></span>
-          <span style="font-size:13px;line-height:1.3;color:rgba(255,255,255,.75)">Empresa autorizada<br>OS10 de Carabineros</span>
+          <span style="font-size:13px;line-height:1.3;color:rgba(255,255,255,.75)">Empresa autorizada<br>OS10 de Carabineros</span>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:14px">
@@ -331,13 +309,13 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:#8FB8FF">Empresa</span>
         <a href="nosotros.html" style="color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff">Nosotros</a>
         <a href="#cotizar" onClick="{{ openPanel }}" style="color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff">Cotizar</a>
-        <a href="mailto:postulaciones@alpha4.cl" style="color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff">Trabaja con nosotros</a>
+        <a href="mailto:postulaciones@alpha4.cl" style="color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff">Trabaja con nosotros</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:14px">
         <span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:#8FB8FF">Contacto</span>
         <a href="https://wa.me/56939554606" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff"><img src="icons/whatsapp-l.svg" alt="" style="width:17px;height:17px">+56 9 3955 4606</a>
         <a href="mailto:ventas@alpha4.cl" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff"><img src="icons/mail-l.svg" alt="" style="width:17px;height:17px">ventas@alpha4.cl</a>
-        <span style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px"><img src="icons/clock-l.svg" alt="" style="width:17px;height:17px">Lun a vie, 9:00 a 19:00</span>
+        <span style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px"><img src="icons/clock-l.svg" alt="" style="width:17px;height:17px">Lun a vie, 9:00 a 19:00</span>
         <a href="https://instagram.com" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.72);font-size:15px;letter-spacing:-0.2px" style-hover="color:#fff"><img src="icons/instagram-l.svg" alt="" style="width:17px;height:17px">Instagram</a>
       </div>
     </div>
@@ -366,7 +344,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
   <div style="position:relative;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px clamp(20px,2.6vw,28px) 12px">
     <div style="display:flex;flex-direction:column;gap:7px">
             <div style="font-family:'Rubik',sans-serif;font-weight:300;font-size:28px;line-height:1.05;letter-spacing:-0.04em">Cotiza tu <strong style="font-weight:600">proyecto</strong></div>
-      <div style="font-size:13.5px;line-height:1.4;letter-spacing:-0.2px;color:rgba(255,255,255,.68);max-width:360px">Cuéntanos qué necesitas y diseñamos una solución a la medida de tu operación.</div>
+      <div style="font-size:13.5px;line-height:1.4;letter-spacing:-0.2px;color:rgba(255,255,255,.68);max-width:360px">Cuéntanos qué necesitas y diseñamos una solución a la medida de tu operación.</div>
     </div>
     <button onClick="{{ closePanel }}" aria-label="Cerrar" style="width:40px;height:40px;flex:none;border:0;border-radius:12px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);cursor:pointer;display:grid;place-items:center;transition:background-color .15s" style-hover="background-color:rgba(255,255,255,.16)"><img src="icons/close-w.svg" alt="" style="width:18px;height:18px"></button>
   </div>
@@ -376,7 +354,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <input type="hidden" name="pagina" value="nosotros"><input type="hidden" name="origen" value="{{ origin }}">
         <sc-if value="{{ ddOpen }}" hint-placeholder-val="{{ false }}"><div onClick="{{ ddClose }}" style="position:fixed;inset:0;z-index:4"></div></sc-if>
         <div style="position:relative;z-index:5;display:flex;flex-direction:column;gap:8px">
-          <span id="svc-lbl" style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">01</span>Servicio de interés</span>
+          <span id="svc-lbl" style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">01</span>Servicio de interés</span>
           <input type="hidden" name="servicio" value="{{ selSvc }}">
           <button type="button" onClick="{{ ddToggle }}" aria-haspopup="listbox" aria-expanded="{{ ddExp }}" aria-labelledby="svc-lbl" style="position:relative;width:100%;height:48px;padding:0 44px 0 52px;border:0;border-radius:12px;display:flex;align-items:center;text-align:left;cursor:pointer;background:{{ ddBg }};box-shadow:{{ selRing }};font-family:inherit;font-size:16px;color:{{ selColor }};transition:box-shadow .3s,background-color .2s" style-hover="background:rgba(255,255,255,.07)">
             <span aria-hidden="true" style="position:absolute;left:7px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:{{ selTile }};transition:background-color .2s"><img src="icons/{{ selIcon }}-{{ selIv }}.svg" alt="" style="width:17px;height:17px"></span>
@@ -385,7 +363,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
           </button>
           <sc-if value="{{ ddOpen }}" hint-placeholder-val="{{ false }}">
             <div role="listbox" aria-labelledby="svc-lbl" style="position:absolute;left:0;right:0;top:calc(100% + 6px);padding:10px;border-radius:16px;background:linear-gradient(180deg,#0E2148,#081633);box-shadow:inset 0 0 0 1px rgba(143,184,255,.22),0 24px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:6px">
-              <span style="padding:2px 6px;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8FB8FF">Seguridad y tecnología</span>
+              <span style="padding:2px 6px;font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8FB8FF">Seguridad y tecnología</span>
               <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px">
               <sc-for list="{{ ddMain }}" as="o" hint-placeholder-count="0">
                 <button type="button" role="option" aria-selected="{{ o.sel }}" onClick="{{ o.pick }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 8px;border:0;border-radius:10px;cursor:pointer;text-align:left;font-family:inherit;font-size:13.5px;font-weight:500;line-height:1.2;letter-spacing:-0.1px;color:#fff;background:{{ o.bg }};box-shadow:{{ o.ring }};transition:background-color .15s" style-hover="background:rgba(143,184,255,.12)"><span style="width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;background:{{ o.tile }}"><img src="icons/{{ o.icon }}-{{ o.iv }}.svg" alt="" style="width:16px;height:16px"></span><span style="min-width:0">{{ o.label }}</span></button>
@@ -413,7 +391,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
         <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)"><span style="display:flex;align-items:center;gap:10px"><span style="font-family:'Rubik',sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#62D6F5">03</span>Mensaje <span style="color:rgba(255,255,255,.45);font-weight:400">(opcional)</span></span><textarea name="mensaje" rows="2" placeholder="Ej: guardias para una planta en Talca, turno 24/7" style="min-height:70px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font-family:inherit;font-size:16px;line-height:1.4;color:#fff;outline:none;resize:vertical" style-focus="border-color:#62D6F5;box-shadow:0 0 0 4px rgba(98,214,245,.16)"></textarea></label>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:2px">
           <button type="submit" style="height:52px;padding:0 8px 0 22px;border:0;border-radius:12px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;background:#2F6FE4;color:#fff;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:-0.2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 30px rgba(47,111,228,.4);transition:background-color .15s,transform .15s" style-hover="background-color:#2558BE" style-active="transform:scale(.98)">Enviar solicitud<span style="width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center"><img src="icons/arrow-n.svg" alt="" style="width:17px;height:17px"></span></button>
-          <span style="display:flex;align-items:center;gap:7px;font-size:12.5px;color:rgba(255,255,255,.5)"><img src="icons/lock-l.svg" alt="" style="width:14px;height:14px">Usamos tus datos solo para responder tu solicitud.</span>
+          <span style="display:flex;align-items:center;gap:7px;font-size:12.5px;color:rgba(255,255,255,.5)"><img src="icons/lock-l.svg" alt="" style="width:14px;height:14px">Usamos tus datos solo para responder tu solicitud.</span>
         </div>
       </form>
     </sc-if>
@@ -421,7 +399,7 @@ input::placeholder,textarea::placeholder{color:#98A1B0}
       <div style="min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center">
         <span style="width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:rgba(61,220,151,.12);box-shadow:inset 0 0 0 1px rgba(61,220,151,.4)"><img src="icons/check-l.svg" alt="" style="width:30px;height:30px"></span>
         <div style="font-family:'Rubik',sans-serif;font-weight:400;font-size:28px;letter-spacing:-0.03em">Solicitud enviada</div>
-        <div style="font-size:14px;color:rgba(255,255,255,.62)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.62)">Te contactamos de lunes a viernes, de 9:00 a 19:00 hrs.</div>
       </div>
     </sc-if>
   </div>
@@ -513,19 +491,19 @@ class Component extends DCLogic {
 
   T_DUR = 6500;
   T_DATA = [
-    ['Alpha 4 ha demostrado ser una empresa seria y confiable. Gracias a su servicio se han podido prevenir potenciales robos en los espacios vigilados por ellos.', 'Recadero Ossa', 'Gerente General', 'WAPRI', 'assets/testimonios/wapri.png', 'W'],
-    ['En los tiempos que se viven, han logrado un aporte a la tranquilidad del proyecto y a quienes lo dirigimos.', 'Aníbal Vial', 'Gerente General', 'Agrícola Los Culenes', '', 'LC'],
-    ['Tras muchos intentos y desilusiones con empresas de alarmas tradicionales, dimos con Alpha 4, un aliado muy importante en la seguridad de nuestra empresa. Recomendado al 100%.', 'Benjamin Kunstmann', 'Gerente de Planta', 'Kunstmann Outdoor', '', 'KO'],
-    ['Nos hicieron una asesoría y propuesta a medida, y la instalación fue rápida. Hoy nos sentimos más seguros con una barrera de prevención robusta e integral.', 'Marlon Jiménez', 'Gerente de Planta', 'Frutasol', 'assets/testimonios/frutasol.png', 'F'],
-    ['Tras múltiples robos contactamos a Alpha 4. Nos brindaron asesoría completa y nos deja más tranquilos saber que nuestras instalaciones están bien protegidas.', 'Sebastián Castro', 'Administrador General', 'Agrícola Matriz', '', 'AM'],
-    ['Alpha 4 ha sido un gran aliado. Es de vital importancia trabajar y descansar tranquilos sabiendo que la seguridad está en buenas manos.', 'Catalina Mac Clure', 'Socia', 'Heladería San Francisco', '', 'SF'],
-    ['Nos dan la tranquilidad necesaria para resguardar nuestras instalaciones, con asistencia rápida y oportuna y un equipo profesional destacado.', 'Mario Silva Trejos', 'Socio', 'Constructora SHL', '', 'SHL'],
-    ['Una empresa seria y confiable, con excelentes profesionales conocedores del área de seguridad. 100% recomendada.', 'Jimena Labra', 'Administradora General', 'Colegio San Marcos', '', 'SM'],
-    ['Habían intentado robarnos 3 veces. Alpha 4 nos hizo una propuesta a medida y en las semanas siguientes repelieron 3 intentos de robo. Hoy están en todas nuestras instalaciones.', 'José Suter', 'Socio', 'Viento del Sur', '', 'VS'],
-    ['Su capacidad de respuesta en momentos complejos y su enfoque proactivo nos han permitido anticiparnos a situaciones imprevistas.', 'Claudio Soler', 'Socio', 'Holding Soler', '', 'HS'],
-    ['Destacamos su capacidad para integrar tecnología de última generación con una respuesta profesional y oportuna.', 'César Rodríguez', 'Gerente de Operaciones Industriales', 'Coexca S.A.', 'assets/testimonios/coexca.png', 'C'],
-    ['Su profesionalismo, compromiso y cercanía nos llevaron a confiarles la seguridad de nuestras oficinas corporativas y campos estratégicos.', 'Christian Abud', 'Director Ejecutivo', 'Abud & Cía.', '', 'A&C'],
-    ['Destacamos su compromiso en el cumplimiento de lo acordado y su permanente buena disposición para atender y resolver contingencias.', 'Benigno Riquelme', 'Subgerente Inmobiliario', 'Grupo Empresas Bravo', '', 'GB']
+    ['Alpha 4 ha demostrado ser una empresa seria y confiable. Gracias a su servicio se han podido prevenir potenciales robos en los espacios vigilados por ellos.', 'Recadero Ossa', 'Gerente General', 'WAPRI', 'assets/testimonios/wapri.png', 'W'],
+    ['En los tiempos que se viven, han logrado un aporte a la tranquilidad del proyecto y a quienes lo dirigimos.', 'Aníbal Vial', 'Gerente General', 'Agrícola Los Culenes', '', 'LC'],
+    ['Tras muchos intentos y desilusiones con empresas de alarmas tradicionales, dimos con Alpha 4, un aliado muy importante en la seguridad de nuestra empresa. Recomendado al 100%.', 'Benjamin Kunstmann', 'Gerente de Planta', 'Kunstmann Outdoor', '', 'KO'],
+    ['Nos hicieron una asesoría y propuesta a medida, y la instalación fue rápida. Hoy nos sentimos más seguros con una barrera de prevención robusta e integral.', 'Marlon Jiménez', 'Gerente de Planta', 'Frutasol', 'assets/testimonios/frutasol.png', 'F'],
+    ['Tras múltiples robos contactamos a Alpha 4. Nos brindaron asesoría completa y nos deja más tranquilos saber que nuestras instalaciones están bien protegidas.', 'Sebastián Castro', 'Administrador General', 'Agrícola Matriz', '', 'AM'],
+    ['Alpha 4 ha sido un gran aliado. Es de vital importancia trabajar y descansar tranquilos sabiendo que la seguridad está en buenas manos.', 'Catalina Mac Clure', 'Socia', 'Heladería San Francisco', '', 'SF'],
+    ['Nos dan la tranquilidad necesaria para resguardar nuestras instalaciones, con asistencia rápida y oportuna y un equipo profesional destacado.', 'Mario Silva Trejos', 'Socio', 'Constructora SHL', '', 'SHL'],
+    ['Una empresa seria y confiable, con excelentes profesionales conocedores del área de seguridad. 100% recomendada.', 'Jimena Labra', 'Administradora General', 'Colegio San Marcos', '', 'SM'],
+    ['Habían intentado robarnos 3 veces. Alpha 4 nos hizo una propuesta a medida y en las semanas siguientes repelieron 3 intentos de robo. Hoy están en todas nuestras instalaciones.', 'José Suter', 'Socio', 'Viento del Sur', '', 'VS'],
+    ['Su capacidad de respuesta en momentos complejos y su enfoque proactivo nos han permitido anticiparnos a situaciones imprevistas.', 'Claudio Soler', 'Socio', 'Holding Soler', '', 'HS'],
+    ['Destacamos su capacidad para integrar tecnología de última generación con una respuesta profesional y oportuna.', 'César Rodríguez', 'Gerente de Operaciones Industriales', 'Coexca S.A.', 'assets/testimonios/coexca.png', 'C'],
+    ['Su profesionalismo, compromiso y cercanía nos llevaron a confiarles la seguridad de nuestras oficinas corporativas y campos estratégicos.', 'Christian Abud', 'Director Ejecutivo', 'Abud & Cía.', '', 'A&C'],
+    ['Destacamos su compromiso en el cumplimiento de lo acordado y su permanente buena disposición para atender y resolver contingencias.', 'Benigno Riquelme', 'Subgerente Inmobiliario', 'Grupo Empresas Bravo', '', 'GB']
   ];
   tPv() { return (this.state.w || 1440) >= 900 ? 2 : 1; }
   tStep(dir) {
@@ -573,8 +551,8 @@ class Component extends DCLogic {
     return {
       heroNew: isNew, heroOld: !isNew, heroWide: wide, heroNarrow: !wide,
       heroMinH: wide ? 'clamp(580px,44vw,720px)' : '0px',
-      heroTextPad: wide ? '112px 0 32px' : '108px 0 24px',
-      mqMargin: wide ? '0 0 clamp(24px,2.4vw,36px)' : '-44px 0 28px',
+      heroTextPad: wide ? '112px 0 64px' : '108px 0 56px',
+      mqMargin: wide ? '0 0 clamp(24px,2.4vw,36px)' : '0 0 28px',
       teamSvcs: [
         ['guard', 'Guardias de seguridad'], ['camera', 'Televigilancia con IA'], ['clean', 'Aseo corporativo'],
         ['factory', 'Aseo industrial especializado'], ['sprout', 'Protección de campos'], ['sensor', 'Seguridad electrónica'],
@@ -628,18 +606,18 @@ class Component extends DCLogic {
         leave: () => { if (this.state.hov === i) this.setState({ hov: -1 }); } };
     });
     const team = [
-      ['factory', 'Luciano Martínez', 'Supervisor de Servicios Industriales y Asesor de Seguridad'],
-      ['shield', 'Carlos Espinoza', 'Encargado División Guardias y Aseo Corporativo'],
+      ['factory', 'Luciano Martínez', 'Supervisor de Servicios Industriales y Asesor de Seguridad'],
+      ['shield', 'Carlos Espinoza', 'Encargado División Guardias y Aseo Corporativo'],
       ['camera', 'Erick Campos', 'Encargado Central de Monitoreo'],
       ['cpu', 'Claudio Astudillo', 'Encargado División Técnica'],
       ['coins', 'Diego Rey', 'Encargado Finanzas y RRHH'],
       ['laptop', 'Alonso Campos', 'Asistencia Tecnológica']
     ].map(([icon, name, role]) => ({ icon, name, role }));
     const pillars = [
-      ['eye', 'Supervisión permanente', 'Control continuo de servicios, instalaciones y variables críticas.', 'assets/central-equipo.jpg', '55% 45%'],
-      ['clipboard', 'Protocolos claros', 'Procedimientos, estándares y controles para una operación segura y consistente.', 'assets/control-acceso.jpg', '50% 50%'],
-      ['radio', 'Respuesta coordinada', 'Capacidad de reacción ágil entre operaciones, terreno y central de monitoreo.', 'assets/cam-ronda.jpg', '50% 40%'],
-      ['pin', 'Cobertura operativa', 'Presencia y soporte en múltiples instalaciones, con continuidad y respaldo.', 'assets/cam-dron.jpg', '50% 50%']
+      ['eye', 'Supervisión permanente', 'Control continuo de servicios, instalaciones y variables críticas.', 'assets/central-equipo.jpg', '55% 45%'],
+      ['clipboard', 'Protocolos claros', 'Procedimientos, estándares y controles para una operación segura y consistente.', 'assets/control-acceso.jpg', '50% 50%'],
+      ['radio', 'Respuesta coordinada', 'Capacidad de reacción ágil entre operaciones, terreno y central de monitoreo.', 'assets/cam-ronda.jpg', '50% 40%'],
+      ['pin', 'Cobertura operativa', 'Presencia y soporte en múltiples instalaciones, con continuidad y respaldo.', 'assets/cam-dron.jpg', '50% 50%']
     ].map(([icon, title, desc, img, pos], i) => ({ icon, title, desc, img, pos, delay: i * 90 }));
     return {
       isMobile, isDesktopNav: !isMobile, isMobileNav: isMobile, menuOpen: menu && isMobile,
@@ -657,7 +635,7 @@ class Component extends DCLogic {
       histAr: W < 700 ? '4/5' : '5/4',
       teamCols: W >= 900 ? 'repeat(3,minmax(0,1fr))' : (W >= 600 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)'),
       footSvcs: ['Televigilancia con IA', 'Guardias de seguridad', 'Aseo industrial', 'Protección de campos', 'Seguridad electrónica'],
-      serviceOptions: this.SVC_OPTS = ['Televigilancia con IA', 'Guardias de seguridad', 'Aseo corporativo', 'Aseo industrial especializado', 'Servicios especiales de protección de campos', 'Seguridad electrónica', 'Automatización y control de acceso', 'Alarmas de incendio', 'Proyectos eléctricos', 'A4 Analytics', 'Movimiento de tierra y tala controlada', 'Soluciones a medida'],
+      serviceOptions: this.SVC_OPTS = ['Televigilancia con IA', 'Guardias de seguridad', 'Aseo corporativo', 'Aseo industrial especializado', 'Servicios especiales de protección de campos', 'Seguridad electrónica', 'Automatización y control de acceso', 'Alarmas de incendio', 'Proyectos eléctricos', 'A4 Analytics', 'Movimiento de tierra y tala controlada', 'Soluciones a medida'],
       origin: this.state.origin || 'panel-nosotros', panelForm: !sentPanel, sentPanel,
       submitPanel: e => { e.preventDefault(); this.setState({ sentPanel: true }); },
       showWa: !panel && !menu,
